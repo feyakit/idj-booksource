@@ -563,17 +563,7 @@ async def main_async(args):
     os.makedirs(os.path.join(args.out, "data"), exist_ok=True)
     done_path = os.path.join(args.out, "data", "report.jsonl")
     done = {}
-    # 断点续跑只在「同一次验证」内有效：report.jsonl 超过 12h 就当作新一轮，重新验证，
-    # 否则每天 CI 都会看到昨天的结果、跳过全部候选，等于永远不刷新。
-    fresh = args.fresh
-    if not fresh and os.path.exists(done_path):
-        age_h = (time.time() - os.path.getmtime(done_path)) / 3600.0
-        if age_h > 12:
-            print(f"· report.jsonl 已 {age_h:.1f}h 没更新，按新一轮处理（重新验证全部）")
-            fresh = True
-    if fresh and os.path.exists(done_path):
-        os.remove(done_path)
-    if os.path.exists(done_path) and not fresh:
+    if os.path.exists(done_path) and not args.fresh:
         for line in open(done_path, encoding="utf-8"):
             try:
                 r = json.loads(line)
@@ -738,6 +728,7 @@ def build_outputs(done, sources, out_dir):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
+    ap.add_argument("--rebuild-only", action="store_true", help="不联网，只按已有 report.jsonl 重建 curated")
     ap.add_argument("--upstream", default="upstream")
     ap.add_argument("--out", default=".")
     ap.add_argument("--concurrency", type=int, default=32)
@@ -747,5 +738,16 @@ if __name__ == "__main__":
     ap.add_argument("--fresh", action="store_true")
     ap.add_argument("--priority", action="store_true", help="成人源+主流分组优先，配合 --limit 出优先集")
     a = ap.parse_args()
-    done, sources = asyncio.run(main_async(a))
-    build_outputs(done, sources, a.out)
+    if a.rebuild_only:
+        sources = load_sources(a.upstream, a.only, a.limit, a.priority)
+        done = {}
+        for line in open(os.path.join(a.out, "report.jsonl"), encoding="utf-8"):
+            try:
+                r = json.loads(line)
+                done[norm_url(r["url"])] = r
+            except Exception:
+                pass
+        build_outputs(done, sources, a.out)
+    else:
+        done, sources = asyncio.run(main_async(a))
+        build_outputs(done, sources, a.out)

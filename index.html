@@ -81,9 +81,11 @@
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const base = location.href.replace(/[^/]*$/, '');
-document.getElementById('u-all').textContent = base + 'curated.json';
-document.getElementById('u-adult').textContent = base + 'curated-adult.json';
-document.getElementById('u-report').textContent = base + 'data/report.json';
+// jsDelivr 在国内比 Pages 快得多（实测 1s vs 7s+，Pages 会超时）
+const CDN = 'https://cdn.jsdelivr.net/gh/feyakit/idj-booksource@main/';
+document.getElementById('u-all').textContent = CDN + 'curated.json';
+document.getElementById('u-adult').textContent = CDN + 'curated-adult.json';
+document.getElementById('u-report').textContent = CDN + 'data/report.json';
 document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => {
   const t = document.getElementById(b.dataset.copy).textContent;
   try { await navigator.clipboard.writeText(t); b.textContent='已复制'; setTimeout(()=>b.textContent='复制',1200); }

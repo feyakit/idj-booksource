@@ -62,7 +62,8 @@
    "nextTocUrl": "text.下一页@href"
   },
   "searchUrl": "https://wap.po18bl.com/modules/article/search.php,{\n\"charset\": \"utf-8\",\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}&searchtype=all\"\n}",
-  "weight": 0
+  "weight": 0,
+  "adult": true
  },
  {
   "bookSourceComment": "",
@@ -112,7 +113,8 @@
    "chapterUrl": "a@href"
   },
   "searchUrl": "https://m.po18wx.com/s.php,{\n\"method\": \"POST\",\n\"body\": \"s={{key}}&type=articlename\"\n}",
-  "weight": 0
+  "weight": 0,
+  "adult": true
  },
  {
   "bookSourceGroup": "成人书源",
@@ -158,7 +160,8 @@
    "chapterUrl": "tag.a@href"
   },
   "searchUrl": "/s.php,{\n  \"body\": \"type=articlename&s={{key}}\",\n  \"charset\": \"utf-8\",\n  \"method\": \"POST\"\n}",
-  "weight": 0
+  "weight": 0,
+  "adult": true
  },
  {
   "bookSourceComment": "",
@@ -217,7 +220,8 @@
    "updateTime": ""
   },
   "searchUrl": "/modules/article/search.php,{\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}&searchtype=all\"\n}",
-  "weight": 0
+  "weight": 0,
+  "adult": true
  },
  {
   "bookSourceComment": "PO文中的同站一大堆\nhttps://m.po18az.com\nhttps://m.po18bt.com\nhttps://m.po18sf.com\nhttps://m.po18uu.com\nhttps://m.po18cc.com\nhttps://m.po18mb.com\nhttps://m.po18now.com\nhttps://m.po18wu.com\nhttps://m.txtyzw.com\nhttps://wap.po18bl.com\nhttps://wap.po18.club\nhttps://wap.powenxue1.com\nhttps://m.powenxue5.com\nhttps://m.rouwenwu4.com\nhttps://m.rouwenwu5.com\nhttps://m.m557.com\n  肉文吧： https://wap.rouwen8.com\n新御书屋：https://m.ayushuwu.com\n新御宅屋：https://m.yuzhaiwx.com\n                  https://m.yuzhaiwu.work\n                  https://m.iyuzhaiwu.xyz\n 三九书屋  https://m.sanjiushuwu.com",
@@ -282,7 +286,8 @@
    "nextTocUrl": "text.下一页@href"
   },
   "searchUrl": "/modules/article/search.php,{\n\"charset\": \"utf-8\",\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}&searchtype=all\"\n}",
-  "weight": 0
+  "weight": 0,
+  "adult": true
  },
  {
   "bookSourceComment": "",
@@ -335,7 +340,8 @@
    "nextTocUrl": "option!0:1:2@value"
   },
   "searchUrl": "/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"s={{key}}&submit=搜索&type=articlename\"\n}",
-  "weight": 0
+  "weight": 0,
+  "adult": true
  },
  {
   "bookSourceComment": "（同站）PO18文：\nhttps://wap.po18bl.com\nhttps://m.po18sf.com\nhttps://m.txtyzw.com\nhttps://wap.po18.club\n三九书屋：https://m.sanjiushuwu.com",
@@ -393,7 +399,8 @@
    "nextTocUrl": "text.下一页@href"
   },
   "searchUrl": "/modules/article/search.php,{\n\"charset\": \"utf-8\",\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}&searchtype=all\"\n}",
-  "weight": 0
+  "weight": 0,
+  "adult": true
  },
  {
   "bookSourceComment": "同站：\nhttps://www.po18m.vip\nhttps://www.93pe.com\nhttps://www.isex.work\nhttps://www.nk70.com\n欲望社 https://www.yuwangshe.in\n海棠窝 https://www.haitangwo.com\n另外，该模板还可写sort分类发现(0-16)，具体为：\n分类1::/sort/1/{{page}}.html\n分类2::/sort/2/{{page}}.html\n...\n{{page}}为翻页规则。伸手党可以忽略。。",
@@ -469,7 +476,8 @@
   },
   "searchUrl": "/modules/article/search.php,{\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}\"\n}",
   "variableComment": "",
-  "weight": 1
+  "weight": 1,
+  "adult": true
  },
  {
   "bookSourceComment": "// Error: timeout\n\n同站：https://m.po18vip.me/#🚀\n新御书屋 https://m.yswnovel.com\n 肉宅屋    https://m.rouzhaiwu.info\n寂寞书库 https://m.jimoshuku.com",
@@ -536,7 +544,8 @@
    "nextTocUrl": "text.下一页@href||option@value"
   },
   "searchUrl": "/modules/article/search.php,{\n'charset':'utf-8',\n'method':'POST',\n'body':'searchkey={{key}}'\n}",
-  "weight": 0
+  "weight": 0,
+  "adult": true
  },
  {
   "bookSourceComment": "",
@@ -603,7 +612,8 @@
    "nextTocUrl": "text.下一页@href||option@value"
   },
   "searchUrl": "https://m.po18vip.me/modules/article/search.php,{\n'charset':'utf-8',\n'method':'POST',\n'body':'searchkey={{key}}'\n}",
-  "weight": 0
+  "weight": 0,
+  "adult": true
  },
  {
   "bookSourceComment": "原地址：https://www.po18v.com\n//同站：https://www.po18r.com\n新御书屋 https://www.myushuwu.me ",
@@ -653,6 +663,7 @@
    "chapterUrl": "href"
   },
   "searchUrl": "/search.html,{\n\"charset\": \"utf-8\",\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}\"\n}",
-  "weight": 0
+  "weight": 0,
+  "adult": true
  }
 ]

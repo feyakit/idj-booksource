@@ -7,14 +7,20 @@
 
 ## 一键导入
 
-| 用途 | 地址 |
+在 App 里：**小说 → 书源 → 右上「+」→ 粘贴地址 → 导入书源**。
+
+| 用途 | 地址（按顺序试，第一条不通换下一条） |
 |---|---|
-| 全部可用源 | `https://feyakit.github.io/idj-booksource/curated.json` |
-| 只导成人向 | `https://feyakit.github.io/idj-booksource/curated-adult.json` |
+| 全部可用源 | `https://raw.githubusercontent.com/feyakit/idj-booksource/main/curated.json` |
+| 只导成人向 | `https://raw.githubusercontent.com/feyakit/idj-booksource/main/curated-adult.json` |
+| GitHub 慢/被墙时 | `https://ghfast.top/https://raw.githubusercontent.com/feyakit/idj-booksource/main/curated.json` |
+| Pages（浏览器能开就行） | `https://feyakit.github.io/idj-booksource/curated.json` |
 | 完整验证报告 | `https://feyakit.github.io/idj-booksource/data/report.json` |
 | 网页版入口 | `https://feyakit.github.io/idj-booksource/` |
 
-在 App 里：**我的 → 书源管理 → 网络导入 → 粘贴地址**。
+> 实机经验（小米9 / MIUI 12.5，2026-12）：同一个 `feyakit.github.io` 地址用 curl 能 3.7s 拉下来，
+> 但粘进 App 会直接报 `timeout`（App 自己的请求超时更短、TLS 握手更慢）。**首选 raw.githubusercontent**，
+> 不通再用 `ghfast.top` 中转；`cdn.jsdelivr.net/gh/...@main/...` 也能用，但会缓存约 12 小时，换版本后不立刻生效。
 
 ## 验证口径（四步）
 
@@ -39,7 +45,7 @@
 
 ## 成人向
 
-`curated.json` 里同时包含成人向与普通源；成人向源在 `curated.meta.json` 里标了 `"adult": true`，
+`curated.json` 里同时包含成人向与普通源，**每一条都带 `"adult": true/false`**（同一个字段在 `curated.meta.json` 里也有），
 `bookSourceGroup` 里也带「成人」分组，导入后可以按分组筛选。只想导成人向就用 `curated-adult.json`。
 
 ## 目录
@@ -54,6 +60,7 @@ data/report.json     每条候选的完整验证记录
 data/summary.json    统计（网页版用）
 scripts/legado.py    Legado 规则的 HTTP 侧解析子集
 scripts/verify.py    四步验证
+scripts/rebuild.py   不重跑验证，用已有 report.jsonl 重建 curated（改名/成人标记改了以后用）
 scripts/sync.py      拉上游 + 跑验证 + 重建 curated
 index.html           Pages 入口
 ```

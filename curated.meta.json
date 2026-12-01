@@ -337,5 +337,524 @@
    "诡秘之主": 3,
    "蛊真人": 5
   }
+ },
+ {
+  "name": "五六中文2",
+  "url": "https://www.56zw.com/",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主2宿命之环",
+   "introLen": 97,
+   "detailUrl": "https://www.56yz.com/10_10582/"
+  },
+  "chapters": 400,
+  "contentChars": 4140,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 3,
+   "蛊真人": 2
+  }
+ },
+ {
+  "name": "五六中文1",
+  "url": "https://www.56yz.com",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主2宿命之环",
+   "introLen": 97,
+   "detailUrl": "https://www.56yz.com/10_10582/"
+  },
+  "chapters": 400,
+  "contentChars": 4140,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 3,
+   "蛊真人": 2
+  }
+ },
+ {
+  "name": "何以笙箫1",
+  "url": "http://m.yetianlian.la",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主",
+   "introLen": 112,
+   "detailUrl": "http://m.yetianlian.la/yt297/"
+  },
+  "chapters": 20,
+  "contentChars": 884,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 8,
+   "蛊真人": 8
+  }
+ },
+ {
+  "name": "何以笙箫3",
+  "url": "http://www.yetianlian.net",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主",
+   "introLen": 197,
+   "detailUrl": "http://www.yetianlian.net/yt297/"
+  },
+  "chapters": 400,
+  "contentChars": 2016,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "啃书小说1",
+  "url": "http://www.kenshuzw.com",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "金鳞岂是池中物",
+  "book": {
+   "name": "我非池中物",
+   "introLen": 145,
+   "detailUrl": "http://www.kenshuzw.com/xiaoshuo/255782/"
+  },
+  "chapters": 400,
+  "contentChars": 2257,
+  "hits": {
+   "金鳞岂是池中物": 12,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "大帝书阁",
+  "url": "http://www.bbqsk.net/",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主",
+   "introLen": 32,
+   "detailUrl": "http://www.bbqsk.info/book/82223.html"
+  },
+  "chapters": 400,
+  "contentChars": 2466,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 11,
+   "蛊真人": 11
+  }
+ },
+ {
+  "name": "奇书网书2",
+  "url": "http://www.xqishuta.org/",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "金鳞岂是池中物",
+  "book": {
+   "name": "《池中物》",
+   "introLen": 102,
+   "detailUrl": "http://www.xqishuta.org/Shtml5209.html"
+  },
+  "chapters": 58,
+  "contentChars": 3383,
+  "hits": {
+   "金鳞岂是池中物": 12,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "奇书网小",
+  "url": "https://www.qishuxia.com",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主：星之彩",
+   "introLen": 114,
+   "detailUrl": "https://www.qishuxia.com/book/404597/"
+  },
+  "chapters": 95,
+  "contentChars": 1396,
+  "hits": {
+   "诡秘之主": 11,
+   "蛊真人": 0
+  }
+ },
+ {
+  "name": "奇书网书1",
+  "url": "http://www.xqishuta.com/",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "金鳞岂是池中物",
+  "book": {
+   "name": "《池中物》",
+   "introLen": 102,
+   "detailUrl": "http://www.xqishuta.com/Shtml5209.html"
+  },
+  "chapters": 58,
+  "contentChars": 3383,
+  "hits": {
+   "金鳞岂是池中物": 12,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "御书屋书",
+  "url": "https://m.eyushuwu.com",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 4,
+   "detailUrl": "https://m.eyushuwu.com/128/128698/"
+  },
+  "chapters": 20,
+  "contentChars": 1852,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 7,
+   "蛊真人": 0
+  }
+ },
+ {
+  "name": "快眼看书4",
+  "url": "http://www.xbotaodz.info",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主",
+   "introLen": 112,
+   "detailUrl": "http://www.xbotaodz.info/322877.html"
+  },
+  "chapters": 400,
+  "contentChars": 2469,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "快眼看书3",
+  "url": "http://www.botaodz.com/",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主",
+   "introLen": 112,
+   "detailUrl": "http://www.botaodz.com/322877.html"
+  },
+  "chapters": 400,
+  "contentChars": 2469,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "搜小说网",
+  "url": "https://wap.sou78.com",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "金鳞岂是池中物",
+  "book": {
+   "name": "金鳞岂是池中物",
+   "introLen": 423,
+   "detailUrl": "https://wap.sou78.com/27/27485/"
+  },
+  "chapters": 20,
+  "contentChars": 12689,
+  "hits": {
+   "金鳞岂是池中物": 1,
+   "诡秘之主": 7,
+   "蛊真人": 1
+  }
+ },
+ {
+  "name": "新御书屋4",
+  "url": "https://m.yy228.com",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 113,
+   "detailUrl": "https://m.yy228.com/138/138325/"
+  },
+  "chapters": 20,
+  "contentChars": 1852,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 7,
+   "蛊真人": 0
+  }
+ },
+ {
+  "name": "新御书屋3",
+  "url": "https://m.yswnovel.com",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "首页",
+   "introLen": 96,
+   "detailUrl": "https://m.yswnovel.com/book/99963.html"
+  },
+  "chapters": 20,
+  "contentChars": 1850,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 6,
+   "蛊真人": 0
+  }
+ },
+ {
+  "name": "新御书屋5",
+  "url": "https://wap.xyushuwu11.com",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 96,
+   "detailUrl": "https://wap.xyushuwu11.com/book/94711.html"
+  },
+  "chapters": 87,
+  "contentChars": 1852,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 6,
+   "蛊真人": 0
+  }
+ },
+ {
+  "name": "琦书网啦1",
+  "url": "https://www.7shuwu.org",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "金鳞岂是池中物",
+  "book": {
+   "name": "金鳞岂是池中物（全处修改版）",
+   "introLen": 341,
+   "detailUrl": "https://www.7shuwu.org/book/155891/"
+  },
+  "chapters": 20,
+  "contentChars": 3945,
+  "hits": {
+   "金鳞岂是池中物": 2,
+   "诡秘之主": 12,
+   "蛊真人": 5
+  }
+ },
+ {
+  "name": "看小说网",
+  "url": "https://kanxiaoshuo.org/",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "金鳞岂是池中物",
+  "book": {
+   "name": "金鳞岂是池中物",
+   "introLen": 15,
+   "detailUrl": "https://www.kanxiaoshuo.org/novel/jlqsczw/"
+  },
+  "chapters": 100,
+  "contentChars": 12252,
+  "hits": {
+   "金鳞岂是池中物": 12,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "快眼看书（优+）",
+  "url": "http://www.xbotaodz.com",
+  "group": "小说 书源",
+  "adult": false,
+  "collection": "yck-1067.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主",
+   "introLen": 210,
+   "detailUrl": "http://www.xbotaodz.com/322877.html"
+  },
+  "chapters": 400,
+  "contentChars": 2469,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "书海阁小说",
+  "url": "https://m.shuhaige.tw",
+  "group": "小说源",
+  "adult": false,
+  "collection": "yiove-xingchen.json",
+  "matchedKeyword": "蛊真人",
+  "book": {
+   "name": "重生后我成了蛇蝎美人",
+   "introLen": 200,
+   "detailUrl": "https://m.shuhaige.tw/8612.html"
+  },
+  "chapters": 50,
+  "contentChars": 1620,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 0,
+   "蛊真人": 10
+  }
+ },
+ {
+  "name": "快眼看书",
+  "url": "http://www.booksky.cc#",
+  "group": "小说源",
+  "adult": false,
+  "collection": "yiove-xingchen.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主",
+   "introLen": 112,
+   "detailUrl": "http://www.booksky.cc/322877.html"
+  },
+  "chapters": 400,
+  "contentChars": 2469,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "快眼看书",
+  "url": "http://www.booksky.cc#🎃",
+  "group": "小说源",
+  "adult": false,
+  "collection": "yiove-xingchen.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主",
+   "introLen": 112,
+   "detailUrl": "http://www.booksky.cc/322877.html"
+  },
+  "chapters": 400,
+  "contentChars": 2469,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "精华书阁",
+  "url": "https://wap.jhssd.com/",
+  "group": "小说源",
+  "adult": false,
+  "collection": "yiove-xingchen.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "玄幻小说",
+   "introLen": 395,
+   "detailUrl": "https://wap.jhssd.com/98839/"
+  },
+  "chapters": 20,
+  "contentChars": 1400,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 12,
+   "蛊真人": 0
+  }
+ },
+ {
+  "name": "何以笙箫",
+  "url": "http://m.yetianlian.la#",
+  "group": "小说源",
+  "adult": false,
+  "collection": "yiove-xingchen.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主",
+   "introLen": 112,
+   "detailUrl": "http://m.yetianlian.la/yt297/"
+  },
+  "chapters": 20,
+  "contentChars": 884,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 8,
+   "蛊真人": 8
+  }
+ },
+ {
+  "name": "㊣飞卢小说 #破冰1101",
+  "url": "https://b.faloo.com#pb1101",
+  "group": "小说源",
+  "adult": false,
+  "collection": "yiove-xingchen.json",
+  "matchedKeyword": "金鳞岂是池中物",
+  "book": {
+   "name": "武侠：金鳞岂是池中物",
+   "introLen": 238,
+   "detailUrl": "https://b.faloo.com/1232365.html"
+  },
+  "chapters": 15,
+  "contentChars": 1920,
+  "hits": {
+   "金鳞岂是池中物": 12,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "快眼看书#2",
+  "url": "http://www.xbotaodz.com#🎃",
+  "group": "小说源",
+  "adult": false,
+  "collection": "yiove-xingchen.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主",
+   "introLen": 210,
+   "detailUrl": "http://www.xbotaodz.com/322877.html"
+  },
+  "chapters": 400,
+  "contentChars": 2469,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
  }
 ]

@@ -560,7 +560,8 @@ def load_sources(upstream_dir: str, only=None, limit=None, priority=False):
 async def main_async(args):
     sources = load_sources(args.upstream, args.only, args.limit, args.priority)
     os.makedirs(args.out, exist_ok=True)
-    done_path = os.path.join(args.out, "report.jsonl")
+    os.makedirs(os.path.join(args.out, "data"), exist_ok=True)
+    done_path = os.path.join(args.out, "data", "report.jsonl")
     done = {}
     if os.path.exists(done_path) and not args.fresh:
         for line in open(done_path, encoding="utf-8"):
@@ -607,6 +608,30 @@ async def main_async(args):
     return done, sources
 
 
+def _host(url):
+    try:
+        return urllib.parse.urlparse(url or "").netloc.lower()
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+def disambiguate_names(entries):
+    """同名书源加「· 站点域名」后缀，App 里才分得清；只动 bookSourceName，不动 bookSourceUrl。"""
+    counts = Counter(e.get("bookSourceName", "") for e in entries)
+    used = Counter()
+    for e in entries:
+        name = e.get("bookSourceName", "")
+        if counts[name] <= 1:
+            continue
+        host = _host(e.get("bookSourceUrl", ""))
+        cand = f"{name} · {host}" if host else name
+        used[cand] += 1
+        if used[cand] > 1:
+            cand = f"{cand} #{used[cand]}"
+        e["bookSourceName"] = cand
+    return entries
+
+
 def build_outputs(done, sources, out_dir):
     by_url = {norm_url(s.get("bookSourceUrl")): s for s in sources}
     records = list(done.values())
@@ -618,6 +643,7 @@ def build_outputs(done, sources, out_dir):
         if not src:
             continue
         s = {k: v for k, v in src.items() if not k.startswith("_")}
+        s["adult"] = bool(r.get("adult"))
         curated.append(s)
         if r.get("adult"):
             adult_cur.append(s)
@@ -628,6 +654,8 @@ def build_outputs(done, sources, out_dir):
             "chapters": (r.get("toc") or {}).get("n"), "contentChars": (r.get("content") or {}).get("chars"),
             "hits": {k: v.get("n") for k, v in (r.get("hits") or {}).items()},
         })
+
+    disambiguate_names(curated)
 
     codes = Counter(r.get("code") for r in records)
     rejected = [r for r in records if r.get("code") != "OK"]
@@ -653,12 +681,48 @@ def build_outputs(done, sources, out_dir):
             json.dump(obj, fp, ensure_ascii=False, indent=1)
         print(f"→ {fn}: {len(obj) if isinstance(obj,list) else 'obj'}")
 
+    def write_status(note=""):
+        reason_cn = {"OK": "四步全过", "DEAD": "站点已死/打不开", "BLOCKED_CF": "Cloudflare/人机验证",
+                     "BLOCKED_LOGIN": "需要登录/付费", "NO_RESULT": "搜索解析不出书（规则过期/站小）",
+                     "RULE_STALE": "规则过期（详情/目录/正文取不到）", "SHORT": "正文过短",
+                     "NEED_JS": "需要 JS 渲染", "TIMEOUT": "单源超时", "ERROR": "验证出错"}
+        lines = [f"# 当前状态\n", f"生成时间：{summary['generatedAt']}（UTC）\n",
+                 f"- 上游候选（去重后小说源）：**{summary['candidates']}**",
+                 f"- 本轮已验证：**{summary['checked']}**（未覆盖 {max(0, summary['candidates'] - summary['checked'])} 条）",
+                 f"- 四步全过：**{summary['usable']}** 条，其中成人向 **{summary['adultUsable']}** 条",
+                 f"- 能搜到《金鳞岂是池中物》：**{summary.get('goldenHits', 0)}** 条",
+                 f"- 验证关键词：{'、'.join('《'+k+'》' for k in summary['keywords'])}\n"]
+        if note:
+            lines.append(f"> {note}\n")
+        lines += ["## 失败分布\n", "| 原因 | 条数 |", "|---|---|"]
+        for k, n in (summary.get("codes") or {}).items():
+            lines.append(f"| {reason_cn.get(k, k)} | {n} |")
+        open(os.path.join(out_dir, "STATUS.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
+        print("→ STATUS.md")
+
+    # 上游全挂 / 网络抽风时本轮可能 0 条可用：不能把上一版订阅冲成空
+    old_curated = []
+    old_path = os.path.join(out_dir, "curated.json")
+    if os.path.exists(old_path):
+        try:
+            old_curated = json.load(open(old_path, encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            old_curated = []
+    if not curated and old_curated:
+        print(f"! 本轮 0 条可用，保留上一版 curated.json（{len(old_curated)} 条）不覆盖")
+        dump("rejected.json", rejected)
+        dump("data/report.json", records)
+        dump("data/summary.json", summary)
+        write_status(f"本轮 0 条可用，线上仍是上一版 {len(old_curated)} 条（未覆盖）")
+        return
+
     dump("curated.json", curated)
     dump("curated-adult.json", adult_cur)
     dump("curated.meta.json", meta)
     dump("rejected.json", rejected)
     dump("data/report.json", records)
     dump("data/summary.json", summary)
+    write_status()
     print(json.dumps(summary, ensure_ascii=False, indent=1))
 
 

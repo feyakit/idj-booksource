@@ -41,6 +41,7 @@ def main():
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--concurrency", type=int, default=32)
     ap.add_argument("--skip-download", action="store_true")
+    ap.add_argument("--fresh", action="store_true", help="忽略 data/report.jsonl 断点，全部重新验证")
     a = ap.parse_args()
 
     man = json.load(open(MANIFEST, encoding="utf-8"))
@@ -80,6 +81,8 @@ def main():
            "--concurrency", str(a.concurrency)]
     if a.limit:
         cmd += ["--limit", str(a.limit)]
+    if a.fresh:
+        cmd += ["--fresh"]
     print("=" * 60)
     print(" ".join(cmd))
     r = subprocess.run(cmd)

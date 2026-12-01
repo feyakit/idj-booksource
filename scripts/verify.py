@@ -563,7 +563,17 @@ async def main_async(args):
     os.makedirs(os.path.join(args.out, "data"), exist_ok=True)
     done_path = os.path.join(args.out, "data", "report.jsonl")
     done = {}
-    if os.path.exists(done_path) and not args.fresh:
+    # 断点续跑只在「同一次验证」内有效：report.jsonl 超过 12h 就当作新一轮，重新验证，
+    # 否则每天 CI 都会看到昨天的结果、跳过全部候选，等于永远不刷新。
+    fresh = args.fresh
+    if not fresh and os.path.exists(done_path):
+        age_h = (time.time() - os.path.getmtime(done_path)) / 3600.0
+        if age_h > 12:
+            print(f"· report.jsonl 已 {age_h:.1f}h 没更新，按新一轮处理（重新验证全部）")
+            fresh = True
+    if fresh and os.path.exists(done_path):
+        os.remove(done_path)
+    if os.path.exists(done_path) and not fresh:
         for line in open(done_path, encoding="utf-8"):
             try:
                 r = json.loads(line)

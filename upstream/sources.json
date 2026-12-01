@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T13:06:17Z",
+  "updatedAt": "2026-12-01T14:18:24Z",
   "note": "上游合集清单。sync.py 按这里的 url 原样镜像到 upstream/ 下同名文件，再跑四步验证重建 curated。",
   "collections": [
     {
@@ -11,7 +11,7 @@
       "count": 459,
       "bytes": 4849198,
       "sha256": "ba5bd2c0cb7177cfe77001086f29c0177a5118537b3f3728c5df2c726a8ad441",
-      "fetchedAt": "2026-12-01T13:06:16Z"
+      "fetchedAt": "2026-12-01T14:18:22Z"
     },
     {
       "file": "yiove-xingchen.json",
@@ -21,7 +21,7 @@
       "count": 970,
       "bytes": 5066385,
       "sha256": "7854ed6202e75659ce40f297e364b53c8d0409adfde319d2477be63cb16a778b",
-      "fetchedAt": "2026-12-01T13:06:16Z"
+      "fetchedAt": "2026-12-01T14:18:23Z"
     },
     {
       "file": "luanmuc-books.json",
@@ -31,7 +31,7 @@
       "count": 1735,
       "bytes": 10019965,
       "sha256": "0f2a1564bcd9a55ae5f9ac0e409a2bb0becd3e1bbedc5128fba71f1df8377571",
-      "fetchedAt": "2026-12-01T13:06:17Z"
+      "fetchedAt": "2026-12-01T14:18:24Z"
     }
   ]
 }

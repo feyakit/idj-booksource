@@ -134,13 +134,14 @@ function render(){
       if (!hay.includes(Q)) return false;
     }
     if (F.has('adult') && !m.adult) return false;
-    if (F.has('golden') && !(m.hits?.['金鳞岂是池中物'] > 0)) return false;
+    if (F.has('golden') && !m.golden) return false;
     if (F.has('normal') && !(m.hits?.['诡秘之主'] > 0)) return false;
     return true;
   });
   if (!list.length) { $('#rows').innerHTML = `<tr><td colspan="5" class="empty">没有匹配的源</td></tr>`; return; }
   $('#rows').innerHTML = list.map(m => {
-    const books = Object.entries(m.hits || {}).filter(([, n]) => n > 0).map(([k]) => k).join('、') || '—';
+    const books = Object.entries(m.hits || {}).filter(([, n]) => n > 0)
+      .map(([k, n]) => `${k}×${n}`).join('、') || '—（能开书能读，但搜不到这三个词）';
     return `<tr>
       <td class="name">${esc(m.name)}${m.adult ? '<span class="tag a">成人</span>' : ''}</td>
       <td class="url">${esc((m.url||'').replace(/^https?:\/\//,''))}</td>

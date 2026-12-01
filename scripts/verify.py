@@ -237,7 +237,7 @@ def build_search(url_tpl: str, key: str, page: int = 1, base: str = ""):
     return method, u, body, headers
 
 
-async def verify_source(f: Fetcher, src: dict, kws) -> dict:
+async def verify_source(f: Fetcher, src: dict, kws, target_only: bool = False, deep: bool = False) -> dict:
     name = src.get("bookSourceName") or src.get("bookSourceUrl")
     base = (src.get("bookSourceUrl") or "").strip()
     rec = {
@@ -340,19 +340,38 @@ async def verify_source(f: Fetcher, src: dict, kws) -> dict:
                     items.append({"name": nm, "author": "", "bookUrl": ""})
         # 相关性门：站点若忽略关键词，会返回同一批推荐书 —— 必须能在结果里看到关键词
         probe = kw[:4]
-        relevant = bool(items) and (any(probe in (it.get("name") or "") for it in items)
-                                    or f">{kw}<" in text or f'"{kw}"' in text)
-        rec["hits"][kw] = {"kind": kind, "n": len(items) if relevant else 0, "first": items[:3],
-                          "relevant": relevant}
-        if items and relevant and best is None:
-            best = (kw, kind, items)
+        # 「命中」只认结果条目名里含关键词：站点把关键词原样回显却返回另一批推荐书时不算命中。
+        # 但四步能不能跑通与命中无关 —— 搜到别的书也能证明这条源的详情/目录/正文规则是活的，
+        # 所以 curated 只要求四步全过，命中情况单列在 hits 里。
+        hit_items = [it for it in items if probe in (it.get("name") or "")]
+        rec["hits"][kw] = {"kind": kind, "n": len(items), "hit": len(hit_items),
+                           "first": (hit_items or items)[:3], "relevant": bool(hit_items)}
+        if hit_items:
+            rec.setdefault("_hitItems", {})[kw] = hit_items[:10]
+        if items and best is None or (hit_items and best is not None and not best[3]):
+            if hit_items:
+                best = (kw, kind, items, True)
+            elif best is None:
+                best = (kw, kind, items, False)
 
     if not best:
         # 有没有“搜到了但没有书”的：规则过期 或 站点无此书
         rec.update(code="NO_RESULT", reason="搜索页能开但三个关键词都解析不出书籍（规则过期或站小）")
         return rec
 
-    kw, kind, items = best
+    kw, kind, items, kw_hit = best
+    if target_only:
+        # 只验「书名里真的含关键词」的条目，而不是搜索页第一条（首页常是广告/推荐位）
+        cand = []
+        for _kind, kk in kws:
+            cand += rec.get("_hitItems", {}).get(kk, [])
+        cand = [it for it in cand if it.get("bookUrl")]
+        if not cand:
+            rec.update(code="NO_HIT", reason="搜索页能开，但结果里没有书名含关键词的条目")
+            return rec
+        items = cand
+        rec["matched"] = {"keyword": kw, "name": items[0]["name"],
+                          "author": items[0].get("author", ""), "bookUrl": items[0]["bookUrl"]}
     # 优先挑一个 bookUrl 能取到的条目（有些站首条是广告/块头）
     usable = [it for it in items if it.get("bookUrl")]
     if not usable:
@@ -392,6 +411,7 @@ async def verify_source(f: Fetcher, src: dict, kws) -> dict:
     ddoc = LG.Doc(text, detail_url)
     bctx = {"key": kw, "source": src, "book": {"bookUrl": detail_url}, "url": detail_url, "vars": {}}
     bname = LG.first(rbi.get("name"), bctx, ddoc) or items[0]["name"]
+    site_author = LG.first(rbi.get("author"), bctx, ddoc) or ""
     intro = LG.join_all(rbi.get("intro"), bctx, ddoc)
     toc_rel = LG.first(rbi.get("tocUrl"), bctx, ddoc)
     if not intro.strip():
@@ -401,7 +421,9 @@ async def verify_source(f: Fetcher, src: dict, kws) -> dict:
             return rec
         rec.update(code="RULE_STALE", reason="详情页取不到简介")
         return rec
-    rec["book"] = {"name": bname[:40], "introLen": LG.meaningful_len(intro), "detailUrl": detail_url}
+    rec["book"] = {"name": bname[:40], "introLen": LG.meaningful_len(intro), "detailUrl": detail_url,
+                   "author": (rec.get("matched") or {}).get("author") or (items[0].get("author") or ""),
+                   "siteAuthor": site_author}
     rec["stage"] = "detail"
 
     # ---- step 3: 目录
@@ -437,10 +459,17 @@ async def verify_source(f: Fetcher, src: dict, kws) -> dict:
     rec["toc"] = {"n": len(chapters), "first": chapters[0]["name"]}
     rec["stage"] = "toc"
 
-    # ---- step 4: 正文（最多试 3 章，跳过 上架感言 之类）
+    # ---- step 4: 正文（deep 模式跳过公告/感言，取开头+中段章节，避免只验到上架公告）
     rct = src.get("ruleContent") or {}
     best_len, best_name, err = 0, "", ""
-    for ch in chapters[:3]:
+    tried = []
+    if deep:
+        SKIP_CH = ("公告", "感言", "上架", "请假", "必看", "作品相关", "序章", "后记", "新书")
+        pool = [ch for ch in chapters if not any(s in ch["name"] for s in SKIP_CH) and ch["url"]]
+        picks = pool[:2] + pool[len(pool) // 2:len(pool) // 2 + 1]
+    else:
+        picks = chapters[:3]
+    for ch in picks:
         if not ch["url"]:
             continue
         resp, text2 = await f.get(ch["url"], headers=hdrs)
@@ -452,10 +481,13 @@ async def verify_source(f: Fetcher, src: dict, kws) -> dict:
                 "url": ch["url"], "vars": {}}
         content = LG.join_all(rct.get("content"), cctx, cdoc)
         n = LG.meaningful_len(content)
+        tried.append({"chapter": ch["name"], "chars": n})
         if n > best_len:
             best_len, best_name = n, ch["name"]
-        if best_len > 500:
+        if best_len > 500 and not deep:
             break
+    if tried:
+        rec["contentTried"] = tried
     if best_len > 500:
         rec.update(code="OK", reason="四步全过", stage="content")
         rec["content"] = {"chars": best_len, "chapter": best_name}
@@ -575,6 +607,9 @@ async def main_async(args):
     print(f"· 本轮验证 {len(todo)} 条（跳过已完成 {len(sources)-len(todo)}）")
 
     kws = DEFAULT_KW
+    if getattr(args, "keywords", None):
+        kws = [tuple(x.split("=", 1)) if "=" in x else ("target", x) for x in args.keywords]
+        print(f"· 自定义关键词：{'、'.join(k for _, k in kws)}" + ("（只验命中条目）" if getattr(args, "target_only", False) else ""))
     done_n = 0
     t0 = time.time()
     lock = asyncio.Lock()
@@ -586,7 +621,9 @@ async def main_async(args):
             nonlocal done_n
             try:
                 async with src_sem:
-                    r = await asyncio.wait_for(verify_source(f, src, kws), timeout=args.per_source_timeout)
+                    r = await asyncio.wait_for(
+                        verify_source(f, src, kws, getattr(args, "target_only", False), getattr(args, "deep", False)),
+                        timeout=args.per_source_timeout)
             except asyncio.TimeoutError:
                 r = {"name": src.get("bookSourceName"), "url": src.get("bookSourceUrl"),
                      "code": "TIMEOUT", "reason": f"单源超过 {args.per_source_timeout}s", "stage": None}
@@ -594,6 +631,7 @@ async def main_async(args):
                 r = {"name": src.get("bookSourceName"), "url": src.get("bookSourceUrl"),
                      "code": "ERROR", "reason": f"{type(e).__name__}: {e}", "stage": None}
             r["adult"] = r.get("adult", is_adult(src))
+            r.pop("_hitItems", None)
             async with lock:
                 done_n += 1
                 done[norm_url(src.get("bookSourceUrl"))] = r
@@ -647,12 +685,14 @@ def build_outputs(done, sources, out_dir):
         curated.append(s)
         if r.get("adult"):
             adult_cur.append(s)
+        hits = {k: (v or {}).get("hit", 0) for k, v in (r.get("hits") or {}).items()}
         meta.append({
             "name": r.get("name"), "url": r.get("url"), "group": r.get("group", ""),
             "adult": bool(r.get("adult")), "collection": src.get("_collection", ""),
             "matchedKeyword": r.get("matchedKeyword"), "book": r.get("book"),
             "chapters": (r.get("toc") or {}).get("n"), "contentChars": (r.get("content") or {}).get("chars"),
-            "hits": {k: v.get("n") for k, v in (r.get("hits") or {}).items()},
+            "hits": {k: n for k, n in hits.items() if n},
+            "golden": bool(((r.get("hits") or {}).get("金鳞岂是池中物", {}) or {}).get("relevant")),
         })
 
     disambiguate_names(curated)
@@ -669,9 +709,11 @@ def build_outputs(done, sources, out_dir):
         "keywords": [k for _, k in DEFAULT_KW],
         "collections": dict(Counter(s.get("_collection") for s in sources)),
         "byAdultHit": dict(Counter(
-            ("adult" if (r.get("hits") or {}).get("金鳞岂是池中物", {}).get("n") else "no")
+            ("adult" if ((r.get("hits") or {}).get("金鳞岂是池中物", {}) or {}).get("relevant") else "no")
             for r in ok)),
-        "goldenHits": sum(1 for r in ok if (r.get("hits") or {}).get("金鳞岂是池中物", {}).get("n", 0) > 0),
+        "goldenHits": sum(1 for r in ok if ((r.get("hits") or {}).get("金鳞岂是池中物", {}) or {}).get("relevant")),
+        "goldenRejected": sum(1 for r in records if r.get("code") != "OK"
+                              and ((r.get("hits") or {}).get("金鳞岂是池中物", {}) or {}).get("relevant")),
     }
 
     def dump(fn, obj):
@@ -737,6 +779,12 @@ if __name__ == "__main__":
     ap.add_argument("--per-source-timeout", type=float, default=120)
     ap.add_argument("--fresh", action="store_true")
     ap.add_argument("--priority", action="store_true", help="成人源+主流分组优先，配合 --limit 出优先集")
+    ap.add_argument("--keywords", nargs="*", default=None,
+                    help="自定义搜索关键词，空格分隔；可写 kind=关键词（默认 kind=target）")
+    ap.add_argument("--target-only", action="store_true", dest="target_only",
+                    help="只对书名含关键词的条目跑详情/目录/正文（查某本书能不能搜到+能不能读）")
+    ap.add_argument("--deep", action="store_true",
+                    help="正文验收跳过公告/感言章节，取开头+中段章节（防只验到上架公告）")
     a = ap.parse_args()
     if a.rebuild_only:
         sources = load_sources(a.upstream, a.only, a.limit, a.priority)

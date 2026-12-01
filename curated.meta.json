@@ -1,0 +1,341 @@
+[
+ {
+  "name": "PO18文学3",
+  "url": "https://wap.po18bl.com",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 96,
+   "detailUrl": "https://wap.po18bl.com/book/99798.html"
+  },
+  "chapters": 20,
+  "contentChars": 1850,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 6,
+   "蛊真人": 2
+  }
+ },
+ {
+  "name": "天式从横",
+  "url": "https://m.po18wx.com",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "金鳞岂是池中物",
+  "book": {
+   "name": "金鳞岂是池中物",
+   "introLen": 433,
+   "detailUrl": "https://m.po18wx.com/novel/21337.html"
+  },
+  "chapters": 125,
+  "contentChars": 12702,
+  "hits": {
+   "金鳞岂是池中物": 1,
+   "诡秘之主": 7,
+   "蛊真人": 0
+  }
+ },
+ {
+  "name": "新御书屋6",
+  "url": "https://m.yushuwu.club",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "金鳞岂是池中物",
+  "book": {
+   "name": "金鳞岂是池中物",
+   "introLen": 423,
+   "detailUrl": "https://m.yushuwu.club/novel/54598.html"
+  },
+  "chapters": 126,
+  "contentChars": 12700,
+  "hits": {
+   "金鳞岂是池中物": 1,
+   "诡秘之主": 6,
+   "蛊真人": 0
+  }
+ },
+ {
+  "name": "🎃PO18文学🎃#4",
+  "url": "https://m.po18sf.com",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 96,
+   "detailUrl": "https://m.po18sf.com/book/99798.html"
+  },
+  "chapters": 20,
+  "contentChars": 1850,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 6,
+   "蛊真人": 2
+  }
+ },
+ {
+  "name": "🎃PO18文学🎃#2",
+  "url": "https://m.po18as.com",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 96,
+   "detailUrl": "https://m.po18as.com/100268.html"
+  },
+  "chapters": 20,
+  "contentChars": 1850,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 6,
+   "蛊真人": 2
+  }
+ },
+ {
+  "name": "耽美小说",
+  "url": "https://m.dmx5.cc",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主",
+   "introLen": 249,
+   "detailUrl": "https://m.dmx5.cc/wapbook/49933.html"
+  },
+  "chapters": 25,
+  "contentChars": 1859,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 2,
+   "蛊真人": 2
+  }
+ },
+ {
+  "name": "新御书屋7",
+  "url": "https://m.ayushuwu.com/",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "蛊真人",
+  "book": {
+   "name": "无限血核",
+   "introLen": 75,
+   "detailUrl": "https://m.ayushuwu.com/book/44500.html"
+  },
+  "chapters": 20,
+  "contentChars": 2533,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 0,
+   "蛊真人": 2
+  }
+ },
+ {
+  "name": "🎃PO18文学🎃#6",
+  "url": "https://www.po18site.com",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 101,
+   "detailUrl": "https://www.po18site.com/book/100268"
+  },
+  "chapters": 87,
+  "contentChars": 1850,
+  "hits": {
+   "诡秘之主": 6,
+   "蛊真人": 0
+  }
+ },
+ {
+  "name": "🔞寂寞书库",
+  "url": "https://m.jimoshuku.com",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "首页",
+   "introLen": 96,
+   "detailUrl": "https://m.jimoshuku.com/book/96012.html"
+  },
+  "chapters": 20,
+  "contentChars": 1850,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 6,
+   "蛊真人": 0
+  }
+ },
+ {
+  "name": "🚬 PO18文学",
+  "url": "https://m.po18vip.me/",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "首页",
+   "introLen": 96,
+   "detailUrl": "https://m.po18vip.me/book/104319.html"
+  },
+  "chapters": 20,
+  "contentChars": 1850,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 6,
+   "蛊真人": 0
+  }
+ },
+ {
+  "name": "笔趣阁5",
+  "url": "http://m.b5200.net",
+  "group": "笔趣阁类",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "钥之光",
+   "introLen": 25,
+   "detailUrl": "http://m.b5200.net/info-152160/"
+  },
+  "chapters": 20,
+  "contentChars": 2222,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "🔞PO18文学3",
+  "url": "https://www.powenwu15.com",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 96,
+   "detailUrl": "https://www.powenwu15.com/book/98043.html"
+  },
+  "chapters": 87,
+  "contentChars": 1852,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 6,
+   "蛊真人": 0
+  }
+ },
+ {
+  "name": "笔趣阁80",
+  "url": "https://m.bqg6.xyz",
+  "group": "笔趣阁类",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "钥之光",
+   "introLen": 25,
+   "detailUrl": "https://m.bqg6.xyz/info-152160/"
+  },
+  "chapters": 20,
+  "contentChars": 2222,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 12,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "笔趣阁92",
+  "url": "https://m.qbiqus.com",
+  "group": "笔趣阁类",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "蛊真人",
+  "book": {
+   "name": "蛊真人",
+   "introLen": 81,
+   "detailUrl": "https://m.qbiqus.com/book/70912/"
+  },
+  "chapters": 20,
+  "contentChars": 2263,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 0,
+   "蛊真人": 3
+  }
+ },
+ {
+  "name": "笔趣阁140",
+  "url": "https://www.biquluo.la",
+  "group": "笔趣阁类",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "金鳞岂是池中物",
+  "book": {
+   "name": "我非池中物",
+   "introLen": 145,
+   "detailUrl": "https://www.biquluo.la/171/171443/"
+  },
+  "chapters": 400,
+  "contentChars": 3364,
+  "hits": {
+   "金鳞岂是池中物": 11,
+   "诡秘之主": 11,
+   "蛊真人": 11
+  }
+ },
+ {
+  "name": "笔趣阁136",
+  "url": "https://www.biquges123.com",
+  "group": "笔趣阁类",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "金鳞岂是池中物",
+  "book": {
+   "name": "将军令",
+   "introLen": 3,
+   "detailUrl": "https://www.biquges123.com/72074"
+  },
+  "chapters": 400,
+  "contentChars": 2658,
+  "hits": {
+   "金鳞岂是池中物": 12,
+   "诡秘之主": 6,
+   "蛊真人": 12
+  }
+ },
+ {
+  "name": "笔趣阁142",
+  "url": "https://www.biqusan.com/",
+  "group": "笔趣阁类",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主：瑶光",
+   "introLen": 196,
+   "detailUrl": "https://www.biqusan.com/61_61098/"
+  },
+  "chapters": 400,
+  "contentChars": 4456,
+  "hits": {
+   "金鳞岂是池中物": 0,
+   "诡秘之主": 3,
+   "蛊真人": 5
+  }
+ }
+]

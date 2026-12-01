@@ -1,0 +1,31 @@
+{
+ "generatedAt": "2026-12-01T12:38:21Z",
+ "candidates": 320,
+ "checked": 320,
+ "usable": 17,
+ "adultUsable": 11,
+ "codes": {
+  "NO_RESULT": 118,
+  "DEAD": 97,
+  "RULE_STALE": 54,
+  "TIMEOUT": 20,
+  "OK": 17,
+  "BLOCKED_CF": 12,
+  "ERROR": 2
+ },
+ "adultCandidates": 187,
+ "adultOk": 11,
+ "keywords": [
+  "金鳞岂是池中物",
+  "诡秘之主",
+  "蛊真人"
+ ],
+ "collections": {
+  "luanmuc-books.json": 320
+ },
+ "byAdultHit": {
+  "no": 13,
+  "adult": 4
+ },
+ "goldenHits": 4
+}

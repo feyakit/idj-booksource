@@ -1,0 +1,25 @@
+{
+  "updatedAt": "2026-12-01T12:30:00Z",
+  "note": "上游合集清单。sync.py 按这里的 url 原样镜像到 upstream/ 下同名文件，再跑四步验证重建 curated。",
+  "collections": [
+    {
+      "file": "yck-1067.json",
+      "title": "YCK 书单 1067（墨辰整理系列）",
+      "url": "https://www.yck2026.fun/yuedu/shuyuans/json/id/1067.json",
+      "mirror": "https://www.yckceo.com/yuedu/shuyuans/json/id/1067.json",
+      "note": "YCK 站的书源合集，含小说/漫画/听书/影视/音乐/特殊多分组；本仓只保留 bookSourceType=0 的小说源"
+    },
+    {
+      "file": "yiove-xingchen.json",
+      "title": "Yiove 星辰整理书源合集",
+      "url": "https://shuyuan-api.yiove.com/import/book-source-collection/f3f55c6e-723b-4055-b254-124c9d88c5cb",
+      "note": "Yiove 书源站公开合集（合集 ID f3f55c6e…），小说源为主"
+    },
+    {
+      "file": "luanmuc-books.json",
+      "title": "luanmuc 书源库（1735 条，含成人分组）",
+      "url": "https://raw.githubusercontent.com/luanmuc/legado-book-sources/main/books.json",
+      "note": "每日维护的整理版书源库，分组含「成人书源」237 条，是本次成人向覆盖的主要来源"
+    }
+  ]
+}

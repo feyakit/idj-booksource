@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>iDuanJu 书源订阅源</title>
+<style>
+  :root{--bg:#0b0c0e;--card:#15171b;--card2:#1c1f25;--line:#272b33;--fg:#e9edf4;--muted:#8b93a1;--accent:#ff5a5f;--ok:#3ecf8e;--warn:#f0a742}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+  .wrap{max-width:1120px;margin:0 auto;padding:30px 18px 70px}
+  h1{font-size:23px;margin:0 0 6px}
+  .sub{color:var(--muted);font-size:13px;margin:0 0 22px}
+  .sub code{color:#c9d1d9}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:0 0 22px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .stat b{display:block;font-size:24px;line-height:1.2}
+  .stat span{font-size:12px;color:var(--muted)}
+  .urls{display:grid;gap:8px;margin-bottom:20px}
+  .url{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;flex-wrap:wrap}
+  .url b{font-size:12px;color:var(--muted);font-weight:600;min-width:104px}
+  .url code{flex:1;min-width:200px;font-size:12.5px;color:#c9d1d9;overflow-wrap:anywhere;font-family:ui-monospace,Menlo,monospace}
+  .url button{background:var(--accent);color:#fff;border:0;border-radius:7px;padding:6px 12px;font-size:12px;cursor:pointer}
+  .url.hl code{color:#ffd9da}
+  .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
+  input[type=search]{flex:1;min-width:200px;background:var(--card2);border:1px solid var(--line);color:var(--fg);border-radius:9px;padding:9px 12px;font-size:13px;outline:none}
+  .pill{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer;user-select:none}
+  .pill.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:12px;position:sticky;top:0;background:var(--bg)}
+  td.name{font-weight:600}
+  td.url{font-family:ui-monospace,Menlo,monospace;font-size:11.5px;color:#9aa4b2;overflow-wrap:anywhere}
+  .tag{font-size:10.5px;padding:1px 6px;border-radius:5px;background:#232830;color:#9aa4b2;display:inline-block;margin-left:6px}
+  .tag.a{background:#3a1d20;color:#ff9a9c}
+  .tag.g{background:#14301f;color:#5fdc9e}
+  .legend{color:var(--muted);font-size:12px;margin:18px 0 8px}
+  .reasons{display:grid;gap:6px;margin-top:10px}
+  .reason{display:flex;gap:10px;align-items:center;font-size:12.5px;color:#b7bfcb}
+  .reason .b2{flex:1;height:8px;background:var(--card2);border-radius:4px;overflow:hidden}
+  .reason .b2 i{display:block;height:100%;background:#4a5262}
+  .foot{margin-top:34px;color:var(--muted);font-size:12px;line-height:1.9}
+  .empty{padding:26px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>iDuanJu 书源订阅源</h1>
+  <p class="sub">从公开 Legado 合集里逐条跑四步验证（搜索 → 详情 → 目录 ≥10 章 → 正文 &gt;500 字），只留真的能看的源。数据时间：<span id="ts">—</span></p>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="urls">
+    <div class="url"><b>全部可用源</b><code id="u-all">curated.json</code><button data-copy="u-all">复制</button></div>
+    <div class="url hl"><b>只导成人向</b><code id="u-adult">curated-adult.json</code><button data-copy="u-adult">复制</button></div>
+    <div class="url"><b>完整报告</b><code id="u-report">data/report.json</code><button data-copy="u-report">复制</button></div>
+  </div>
+
+  <div class="bar">
+    <input type="search" id="q" placeholder="搜源名 / 站点 / 分组…">
+    <span class="pill" data-f="adult">只看成人</span>
+    <span class="pill" data-f="golden">命中《金鳞岂是池中物》</span>
+    <span class="pill" data-f="normal">命中《诡秘之主》</span>
+  </div>
+
+  <table>
+    <thead><tr><th>源名</th><th>站点</th><th>命中书</th><th>目录</th><th>正文</th></tr></thead>
+    <tbody id="rows"><tr><td colspan="5" class="empty">加载中…</td></tr></tbody>
+  </table>
+
+  <div class="legend">全部候选的失败原因（本轮共 <span id="tn">0</span> 条候选）</div>
+  <div class="reasons" id="reasons"></div>
+
+  <div class="foot">
+    <div>本仓只存<b>规则 JSON</b>，不抓存任何正文；源规则版权归各合集作者，见 <code>NOTICE.md</code>。</div>
+    <div>验证只做 HTTP 层：命中关键词为《金鳞岂是池中物》《诡秘之主》《蛊真人》任一即继续跑完四步。</div>
+    <div>每天 UTC 19:37 自动重拉上游 + 重新验证。</div>
+  </div>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const base = location.href.replace(/[^/]*$/, '');
+document.getElementById('u-all').textContent = base + 'curated.json';
+document.getElementById('u-adult').textContent = base + 'curated-adult.json';
+document.getElementById('u-report').textContent = base + 'data/report.json';
+document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => {
+  const t = document.getElementById(b.dataset.copy).textContent;
+  try { await navigator.clipboard.writeText(t); b.textContent='已复制'; setTimeout(()=>b.textContent='复制',1200); }
+  catch { prompt('手动复制：', t); }
+});
+
+let META = [], Q = '', F = new Set();
+const REASON = {
+  OK:['四步全过',''], DEAD:['站点打不开/已死',''], BLOCKED_CF:['Cloudflare/人机验证',''],
+  BLOCKED_LOGIN:['需要登录/付费',''], NO_RESULT:['搜索解析不出书（规则过期或站小）',''],
+  RULE_STALE:['规则过期（详情/目录/正文取不到）',''], SHORT:['正文过短（付费/截断）',''],
+  NEED_JS:['需要 JS 渲染',''], TIMEOUT:['验证超时',''], ERROR:['验证出错','']
+};
+
+fetch(base + 'data/summary.json', {cache:'no-store'}).then(r => r.json()).then(s => {
+  $('#ts').textContent = (s.generatedAt || '').replace('T',' ').replace('Z',' UTC');
+  $('#tn').textContent = s.checked ?? s.candidates ?? 0;
+  const cards = [
+    [s.usable, '可用源（四步全过）'], [s.adultUsable, '其中成人向'], [s.goldenHits, '能搜到《金鳞》'],
+    [s.candidates, '候选源'], [s.checked, '本轮验证']
+  ];
+  $('#stats').innerHTML = cards.map(([n, t]) => `<div class="stat"><b>${n ?? 0}</b><span>${t}</span></div>`).join('');
+  const codes = s.codes || {};
+  const total = Object.values(codes).reduce((a, b) => a + b, 0) || 1;
+  $('#reasons').innerHTML = Object.entries(codes).sort((a,b)=>b[1]-a[1]).map(([k,v]) =>
+    `<div class="reason"><span style="min-width:170px">${esc((REASON[k]||[k])[0])}</span>
+     <span class="b2"><i style="width:${(v/total*100).toFixed(1)}%"></i></span>
+     <span style="min-width:44px;text-align:right">${v}</span></div>`).join('');
+}).catch(e => { $('#stats').innerHTML = `<div class="stat"><b>!</b><span>summary 读取失败 ${esc(e.message)}</span></div>`; });
+
+fetch(base + 'curated.meta.json', {cache:'no-store'}).then(r => r.json()).then(list => { META = list; render(); })
+  .catch(() => { $('#rows').innerHTML = '<tr><td colspan="5" class="empty">curated.meta.json 未就绪</td></tr>'; });
+
+$('#q').oninput = e => { Q = e.target.value.trim().toLowerCase(); render(); };
+document.querySelectorAll('.pill').forEach(p => p.onclick = () => {
+  const f = p.dataset.f;
+  F.has(f) ? F.delete(f) : F.add(f);
+  p.classList.toggle('on', F.has(f));
+  render();
+});
+
+function render(){
+  let list = META.filter(m => {
+    if (Q) {
+      const hay = [m.name, m.url, m.group, m.book?.name].join(' ').toLowerCase();
+      if (!hay.includes(Q)) return false;
+    }
+    if (F.has('adult') && !m.adult) return false;
+    if (F.has('golden') && !(m.hits?.['金鳞岂是池中物'] > 0)) return false;
+    if (F.has('normal') && !(m.hits?.['诡秘之主'] > 0)) return false;
+    return true;
+  });
+  if (!list.length) { $('#rows').innerHTML = `<tr><td colspan="5" class="empty">没有匹配的源</td></tr>`; return; }
+  $('#rows').innerHTML = list.map(m => {
+    const books = Object.entries(m.hits || {}).filter(([, n]) => n > 0).map(([k]) => k).join('、') || '—';
+    return `<tr>
+      <td class="name">${esc(m.name)}${m.adult ? '<span class="tag a">成人</span>' : ''}</td>
+      <td class="url">${esc((m.url||'').replace(/^https?:\/\//,''))}</td>
+      <td>${esc(books)}</td>
+      <td>${m.chapters ?? '—'} 章</td>
+      <td>${m.contentChars ? (m.contentChars + ' 字') : '—'}</td>
+    </tr>`;
+  }).join('');
+}
+</script>
+</body>
+</html>

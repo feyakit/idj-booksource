@@ -1,0 +1,66 @@
+name: sync
+
+on:
+  schedule:
+    # 每天 UTC 19:37 = 北京时间 03:37
+    - cron: "37 19 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "upstream/sources.json"
+      - ".github/workflows/sync.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: book-source-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: python3 -m pip install --quiet httpx lxml
+
+      - name: Pull upstream + verify + rebuild curated
+        run: python3 scripts/sync.py --concurrency 32
+
+      - name: Summary
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          s = json.load(open("data/summary.json"))
+          print(f"候选 {s['candidates']} · 本轮验证 {s['checked']} · 可用 {s['usable']}（成人向 {s['adultUsable']}）· 能搜到《金鳞》{s.get('goldenHits', 0)}")
+          print("\n```")
+          print(json.dumps(s.get("codes", {}), ensure_ascii=False, indent=1))
+          print("```")
+          PY
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then
+            echo "没有变化，跳过提交"; exit 0
+          fi
+          python3 - <<'PY' > /tmp/msg.txt
+          import json
+          s = json.load(open("data/summary.json"))
+          print(f"chore(sync): 可用 {s['usable']}/{s['checked']}（成人向 {s['adultUsable']}）")
+          print()
+          print(f"upstream 合集 {s['candidates']} 条候选 · 四步验证后保留 {s['usable']} 条")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -F /tmp/msg.txt
+          git push

@@ -64,3 +64,11 @@ jobs:
           git add -A
           git commit -F /tmp/msg.txt
           git push
+
+      # jsDelivr 会按 branch 缓存最长 12h：不刷新的话用户导入到的是旧订阅
+      - name: Purge jsDelivr cache
+        run: |
+          for f in curated.json curated-adult.json data/report.json curated.meta.json; do
+            curl -sS --max-time 20 "https://purge.jsdelivr.net/gh/feyakit/idj-booksource@main/$f" || true
+            echo
+          done

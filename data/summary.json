@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-01T14:45:22Z",
+ "generatedAt": "2026-12-02T16:13:15Z",
  "candidates": 2235,
  "checked": 2235,
- "usable": 44,
- "adultUsable": 8,
+ "usable": 46,
+ "adultUsable": 11,
  "codes": {
   "DEAD": 1148,
-  "NO_RESULT": 653,
-  "RULE_STALE": 250,
-  "BLOCKED_CF": 132,
-  "OK": 44,
+  "NO_RESULT": 649,
+  "RULE_STALE": 251,
+  "BLOCKED_CF": 134,
+  "OK": 46,
   "SHORT": 4,
-  "TIMEOUT": 2,
-  "ERROR": 2
+  "ERROR": 2,
+  "TIMEOUT": 1
  },
  "adultCandidates": 187,
- "adultOk": 8,
+ "adultOk": 11,
  "keywords": [
   "金鳞岂是池中物",
   "诡秘之主",
@@ -27,9 +27,9 @@
   "yiove-xingchen.json": 430
  },
  "byAdultHit": {
-  "no": 39,
+  "no": 41,
   "adult": 5
  },
  "goldenHits": 5,
- "goldenRejected": 44
+ "goldenRejected": 42
 }

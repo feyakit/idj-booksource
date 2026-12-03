@@ -22,27 +22,6 @@
   "golden": false
  },
  {
-  "name": "笔趣阁92",
-  "url": "https://m.qbiqus.com",
-  "group": "笔趣阁类",
-  "adult": false,
-  "collection": "luanmuc-books.json",
-  "matchedKeyword": "蛊真人",
-  "book": {
-   "name": "蛊真人",
-   "introLen": 81,
-   "detailUrl": "https://m.qbiqus.com/book/70912/",
-   "author": "蛊真人",
-   "siteAuthor": "修真小说"
-  },
-  "chapters": 20,
-  "contentChars": 2263,
-  "hits": {
-   "蛊真人": 1
-  },
-  "golden": false
- },
- {
   "name": "笔趣阁80",
   "url": "https://m.bqg6.xyz",
   "group": "笔趣阁类",
@@ -61,6 +40,27 @@
   "hits": {
    "诡秘之主": 11,
    "蛊真人": 10
+  },
+  "golden": false
+ },
+ {
+  "name": "笔趣阁92",
+  "url": "https://m.qbiqus.com",
+  "group": "笔趣阁类",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "蛊真人",
+  "book": {
+   "name": "蛊真人",
+   "introLen": 81,
+   "detailUrl": "https://m.qbiqus.com/book/70912/",
+   "author": "蛊真人",
+   "siteAuthor": "修真小说"
+  },
+  "chapters": 20,
+  "contentChars": 2263,
+  "hits": {
+   "蛊真人": 1
   },
   "golden": false
  },
@@ -87,28 +87,6 @@
   "golden": false
  },
  {
-  "name": "笔趣阁142",
-  "url": "https://www.biqusan.com/",
-  "group": "笔趣阁类",
-  "adult": false,
-  "collection": "luanmuc-books.json",
-  "matchedKeyword": "诡秘之主",
-  "book": {
-   "name": "诡秘之主：瑶光",
-   "introLen": 196,
-   "detailUrl": "https://www.biqusan.com/61_61098/",
-   "author": "霖自斜",
-   "siteAuthor": "作    者：霖自斜"
-  },
-  "chapters": 400,
-  "contentChars": 4456,
-  "hits": {
-   "诡秘之主": 3,
-   "蛊真人": 5
-  },
-  "golden": false
- },
- {
   "name": "笔趣阁136",
   "url": "https://www.biquges123.com",
   "group": "笔趣阁类",
@@ -127,6 +105,28 @@
   "hits": {
    "诡秘之主": 4,
    "蛊真人": 4
+  },
+  "golden": false
+ },
+ {
+  "name": "笔趣阁142",
+  "url": "https://www.biqusan.com/",
+  "group": "笔趣阁类",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主：瑶光",
+   "introLen": 196,
+   "detailUrl": "https://www.biqusan.com/61_61098/",
+   "author": "霖自斜",
+   "siteAuthor": "作    者：霖自斜"
+  },
+  "chapters": 400,
+  "contentChars": 4456,
+  "hits": {
+   "诡秘之主": 3,
+   "蛊真人": 5
   },
   "golden": false
  },
@@ -263,6 +263,25 @@
   "golden": false
  },
  {
+  "name": "天堂深圳",
+  "url": "http://tiantangxiangzuoshenzhenwangyou.qwyd.net",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "金鳞岂是池中物",
+  "book": {
+   "name": "天堂向左 深圳往右",
+   "introLen": 289,
+   "detailUrl": "https://tiantangxiangzuoshenzhenwangyou.qwyd.net/",
+   "author": "",
+   "siteAuthor": "作者：慕容雪村"
+  },
+  "chapters": 29,
+  "contentChars": 950,
+  "hits": {},
+  "golden": false
+ },
+ {
   "name": "奇书网书2",
   "url": "http://www.xqishuta.org/",
   "group": "综合其他",
@@ -273,28 +292,6 @@
    "name": "《诡秘之主》",
    "introLen": 112,
    "detailUrl": "http://www.xqishuta.org/Shtml7310.html",
-   "author": "爱潜水的乌贼",
-   "siteAuthor": "书籍作者：爱潜水的乌贼"
-  },
-  "chapters": 400,
-  "contentChars": 1950,
-  "hits": {
-   "诡秘之主": 11,
-   "蛊真人": 4
-  },
-  "golden": false
- },
- {
-  "name": "奇书网书1",
-  "url": "http://www.xqishuta.com/",
-  "group": "综合其他",
-  "adult": false,
-  "collection": "luanmuc-books.json",
-  "matchedKeyword": "诡秘之主",
-  "book": {
-   "name": "《诡秘之主》",
-   "introLen": 112,
-   "detailUrl": "http://www.xqishuta.com/Shtml7310.html",
    "author": "爱潜水的乌贼",
    "siteAuthor": "书籍作者：爱潜水的乌贼"
   },
@@ -328,42 +325,24 @@
   "golden": false
  },
  {
-  "name": "天堂深圳",
-  "url": "http://tiantangxiangzuoshenzhenwangyou.qwyd.net",
-  "group": "综合其他",
-  "adult": false,
-  "collection": "luanmuc-books.json",
-  "matchedKeyword": "金鳞岂是池中物",
-  "book": {
-   "name": "天堂向左 深圳往右",
-   "introLen": 289,
-   "detailUrl": "https://tiantangxiangzuoshenzhenwangyou.qwyd.net/",
-   "author": "",
-   "siteAuthor": "作者：慕容雪村"
-  },
-  "chapters": 29,
-  "contentChars": 950,
-  "hits": {},
-  "golden": false
- },
- {
-  "name": "御书屋书",
-  "url": "https://m.eyushuwu.com",
+  "name": "奇书网书1",
+  "url": "http://www.xqishuta.com/",
   "group": "综合其他",
   "adult": false,
   "collection": "luanmuc-books.json",
   "matchedKeyword": "诡秘之主",
   "book": {
-   "name": "[诡秘之主] 并依靠废物存活至今",
-   "introLen": 4,
-   "detailUrl": "https://m.eyushuwu.com/128/128698/",
-   "author": "冥河摆渡者",
-   "siteAuthor": "冥河摆渡者"
+   "name": "《诡秘之主》",
+   "introLen": 112,
+   "detailUrl": "http://www.xqishuta.com/Shtml7310.html",
+   "author": "爱潜水的乌贼",
+   "siteAuthor": "书籍作者：爱潜水的乌贼"
   },
-  "chapters": 20,
-  "contentChars": 1852,
+  "chapters": 400,
+  "contentChars": 1950,
   "hits": {
-   "诡秘之主": 7
+   "诡秘之主": 11,
+   "蛊真人": 4
   },
   "golden": false
  },
@@ -412,6 +391,27 @@
   "golden": false
  },
  {
+  "name": "御书屋书",
+  "url": "https://m.eyushuwu.com",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 4,
+   "detailUrl": "https://m.eyushuwu.com/128/128698/",
+   "author": "冥河摆渡者",
+   "siteAuthor": "冥河摆渡者"
+  },
+  "chapters": 20,
+  "contentChars": 1852,
+  "hits": {
+   "诡秘之主": 7
+  },
+  "golden": false
+ },
+ {
   "name": "搜小说网",
   "url": "https://wap.sou78.com",
   "group": "综合其他",
@@ -433,6 +433,27 @@
    "蛊真人": 1
   },
   "golden": true
+ },
+ {
+  "name": "新御书屋4",
+  "url": "https://m.yy228.com",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 113,
+   "detailUrl": "https://m.yy228.com/138/138325/",
+   "author": "冥河摆渡者",
+   "siteAuthor": ""
+  },
+  "chapters": 20,
+  "contentChars": 1852,
+  "hits": {
+   "诡秘之主": 7
+  },
+  "golden": false
  },
  {
   "name": "新御书屋3",
@@ -587,21 +608,21 @@
   "golden": true
  },
  {
-  "name": "🎃PO18文学🎃#4",
-  "url": "https://m.po18sf.com",
+  "name": "PO18文学⑱",
+  "url": "https://www.po18w.vip/",
   "group": "成人书源",
   "adult": true,
   "collection": "luanmuc-books.json",
   "matchedKeyword": "诡秘之主",
   "book": {
    "name": "[诡秘之主] 并依靠废物存活至今",
-   "introLen": 96,
-   "detailUrl": "https://m.po18sf.com/book/99798.html",
-   "author": "冥河摆渡者",
+   "introLen": 101,
+   "detailUrl": "https://www.po18w.vip/book/106741",
+   "author": "",
    "siteAuthor": "作者：冥河摆渡者"
   },
-  "chapters": 20,
-  "contentChars": 1850,
+  "chapters": 87,
+  "contentChars": 1852,
   "hits": {
    "诡秘之主": 6
   },
@@ -630,6 +651,48 @@
   "golden": false
  },
  {
+  "name": "🎃PO18文学🎃#2",
+  "url": "https://m.po18as.com",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 96,
+   "detailUrl": "https://m.po18as.com/100268.html",
+   "author": "冥河摆渡者",
+   "siteAuthor": "作者：冥河摆渡者"
+  },
+  "chapters": 20,
+  "contentChars": 1850,
+  "hits": {
+   "诡秘之主": 6
+  },
+  "golden": false
+ },
+ {
+  "name": "🎃PO18文学🎃#4",
+  "url": "https://m.po18sf.com",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 96,
+   "detailUrl": "https://m.po18sf.com/book/99798.html",
+   "author": "冥河摆渡者",
+   "siteAuthor": "作者：冥河摆渡者"
+  },
+  "chapters": 20,
+  "contentChars": 1850,
+  "hits": {
+   "诡秘之主": 6
+  },
+  "golden": false
+ },
+ {
   "name": "🔞寂寞书库",
   "url": "https://m.jimoshuku.com",
   "group": "成人书源",
@@ -651,23 +714,45 @@
   "golden": false
  },
  {
-  "name": "肉文NP#2",
-  "url": "https://www.rouwennp.org",
+  "name": "🔞PO文屋2",
+  "url": "https://www.powenwu1.com/",
   "group": "成人书源",
   "adult": true,
   "collection": "luanmuc-books.json",
   "matchedKeyword": "诡秘之主",
   "book": {
-   "name": "[诡秘之主] 并依靠废物存活至今",
-   "introLen": 96,
-   "detailUrl": "https://www.rouwennp.org/book/104319.html",
-   "author": "冥河摆渡者",
-   "siteAuthor": "冥河摆渡者"
+   "name": "诡秘之主：星之彩",
+   "introLen": 369,
+   "detailUrl": "https://www.powenwu1.com/249/249643.html",
+   "author": "佚名",
+   "siteAuthor": ""
   },
-  "chapters": 87,
-  "contentChars": 1850,
+  "chapters": 69,
+  "contentChars": 2357,
   "hits": {
-   "诡秘之主": 6
+   "诡秘之主": 12
+  },
+  "golden": false
+ },
+ {
+  "name": "快眼看书（优+）",
+  "url": "http://www.xbotaodz.com",
+  "group": "小说 书源",
+  "adult": false,
+  "collection": "yck-1067.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主",
+   "introLen": 210,
+   "detailUrl": "http://www.xbotaodz.com/322877.html",
+   "author": "作者：爱潜水的乌贼",
+   "siteAuthor": "爱潜水的乌贼"
+  },
+  "chapters": 400,
+  "contentChars": 2469,
+  "hits": {
+   "诡秘之主": 11,
+   "蛊真人": 6
   },
   "golden": false
  },
@@ -711,87 +796,6 @@
   "hits": {
    "诡秘之主": 6
   },
-  "golden": false
- },
- {
-  "name": "po18文学",
-  "url": "https://wap.po18.work/",
-  "group": "成人书源",
-  "adult": true,
-  "collection": "luanmuc-books.json",
-  "matchedKeyword": "诡秘之主",
-  "book": {
-   "name": "诡秘之主",
-   "introLen": 124,
-   "detailUrl": "https://wap.po18.work/book/47842/",
-   "author": "爱潜水的乌贼",
-   "siteAuthor": "作者：爱潜水的乌贼"
-  },
-  "chapters": 25,
-  "contentChars": 1620,
-  "hits": {
-   "诡秘之主": 6
-  },
-  "golden": false
- },
- {
-  "name": "快眼看书（优+）",
-  "url": "http://www.xbotaodz.com",
-  "group": "小说 书源",
-  "adult": false,
-  "collection": "yck-1067.json",
-  "matchedKeyword": "诡秘之主",
-  "book": {
-   "name": "诡秘之主",
-   "introLen": 210,
-   "detailUrl": "http://www.xbotaodz.com/322877.html",
-   "author": "作者：爱潜水的乌贼",
-   "siteAuthor": "爱潜水的乌贼"
-  },
-  "chapters": 400,
-  "contentChars": 2469,
-  "hits": {
-   "诡秘之主": 11,
-   "蛊真人": 6
-  },
-  "golden": false
- },
- {
-  "name": "🎃PO18文学🎃#2",
-  "url": "https://m.po18as.com",
-  "group": "成人书源",
-  "adult": true,
-  "collection": "luanmuc-books.json",
-  "matchedKeyword": "蛊真人",
-  "book": {
-   "name": "无限血核",
-   "introLen": 75,
-   "detailUrl": "https://m.po18as.com/81793.html",
-   "author": "蛊真人",
-   "siteAuthor": "作者：蛊真人"
-  },
-  "chapters": 20,
-  "contentChars": 2533,
-  "hits": {},
-  "golden": false
- },
- {
-  "name": "书海阁小说",
-  "url": "https://m.shuhaige.tw",
-  "group": "小说源",
-  "adult": false,
-  "collection": "yiove-xingchen.json",
-  "matchedKeyword": "金鳞岂是池中物",
-  "book": {
-   "name": "龙凤呈祥",
-   "introLen": 200,
-   "detailUrl": "https://m.shuhaige.tw/39320.html",
-   "author": "",
-   "siteAuthor": "乔家小桥"
-  },
-  "chapters": 50,
-  "contentChars": 1618,
-  "hits": {},
   "golden": false
  },
  {
@@ -839,27 +843,6 @@
   "golden": false
  },
  {
-  "name": "精华书阁",
-  "url": "https://wap.jhssd.com/",
-  "group": "小说源",
-  "adult": false,
-  "collection": "yiove-xingchen.json",
-  "matchedKeyword": "诡秘之主",
-  "book": {
-   "name": "玄幻小说",
-   "introLen": 395,
-   "detailUrl": "https://wap.jhssd.com/98839/",
-   "author": "作者：霖自斜",
-   "siteAuthor": "分类：玄幻小说"
-  },
-  "chapters": 20,
-  "contentChars": 1400,
-  "hits": {
-   "诡秘之主": 12
-  },
-  "golden": false
- },
- {
   "name": "何以笙箫",
   "url": "http://m.yetianlian.la#",
   "group": "小说源",
@@ -879,25 +862,6 @@
    "诡秘之主": 8,
    "蛊真人": 8
   },
-  "golden": false
- },
- {
-  "name": "安之原创",
-  "url": "http://www.azycjd.com#🎃",
-  "group": "小说源",
-  "adult": false,
-  "collection": "yiove-xingchen.json",
-  "matchedKeyword": "金鳞岂是池中物",
-  "book": {
-   "name": "网游之龙啸九天",
-   "introLen": 51,
-   "detailUrl": "http://www.azycjd.com/webnovelmis/mobile/mbookinfor/18334",
-   "author": "枫唯独爱梨",
-   "siteAuthor": ""
-  },
-  "chapters": 16,
-  "contentChars": 2727,
-  "hits": {},
   "golden": false
  },
  {
@@ -922,25 +886,6 @@
    "蛊真人": 11
   },
   "golden": true
- },
- {
-  "name": " 安之原创",
-  "url": "http://www.azycjd.com#一程",
-  "group": "小说源",
-  "adult": false,
-  "collection": "yiove-xingchen.json",
-  "matchedKeyword": "金鳞岂是池中物",
-  "book": {
-   "name": "网游之龙啸九天",
-   "introLen": 51,
-   "detailUrl": "http://www.azycjd.com/webnovelmis/mobile/mbookinfor/18334",
-   "author": "枫唯独爱梨",
-   "siteAuthor": ""
-  },
-  "chapters": 16,
-  "contentChars": 2727,
-  "hits": {},
-  "golden": false
  },
  {
   "name": "梧桐中文",

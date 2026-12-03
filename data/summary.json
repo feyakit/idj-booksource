@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-02T16:13:15Z",
+ "generatedAt": "2026-12-03T20:43:42Z",
  "candidates": 2235,
  "checked": 2235,
- "usable": 46,
+ "usable": 43,
  "adultUsable": 11,
  "codes": {
-  "DEAD": 1148,
-  "NO_RESULT": 649,
-  "RULE_STALE": 251,
-  "BLOCKED_CF": 134,
-  "OK": 46,
+  "DEAD": 1147,
+  "NO_RESULT": 639,
+  "RULE_STALE": 257,
+  "BLOCKED_CF": 142,
+  "OK": 43,
   "SHORT": 4,
   "ERROR": 2,
   "TIMEOUT": 1
@@ -27,9 +27,9 @@
   "yiove-xingchen.json": 430
  },
  "byAdultHit": {
-  "no": 41,
+  "no": 38,
   "adult": 5
  },
  "goldenHits": 5,
- "goldenRejected": 42
+ "goldenRejected": 43
 }

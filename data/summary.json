@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-05T02:29:09Z",
+ "generatedAt": "2026-12-06T01:38:29Z",
  "candidates": 2235,
  "checked": 2235,
- "usable": 48,
- "adultUsable": 12,
+ "usable": 46,
+ "adultUsable": 11,
  "codes": {
-  "DEAD": 1130,
-  "NO_RESULT": 651,
-  "RULE_STALE": 254,
-  "BLOCKED_CF": 146,
-  "OK": 48,
+  "DEAD": 1126,
+  "NO_RESULT": 652,
+  "RULE_STALE": 257,
+  "BLOCKED_CF": 148,
+  "OK": 46,
   "SHORT": 4,
   "ERROR": 2
  },
  "adultCandidates": 187,
- "adultOk": 12,
+ "adultOk": 11,
  "keywords": [
   "金鳞岂是池中物",
   "诡秘之主",
@@ -27,8 +27,8 @@
  },
  "byAdultHit": {
   "no": 42,
-  "adult": 6
+  "adult": 4
  },
- "goldenHits": 6,
+ "goldenHits": 4,
  "goldenRejected": 43
 }

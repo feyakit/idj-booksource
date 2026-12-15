@@ -225,60 +225,6 @@
  {
   "bookSourceComment": "",
   "bookSourceGroup": "成人书源",
-  "bookSourceName": "耽美小说",
-  "bookSourceType": 0,
-  "bookSourceUrl": "https://m.dmx5.cc",
-  "bookUrlPattern": "",
-  "customOrder": 1700,
-  "enabled": true,
-  "enabledCookieJar": true,
-  "enabledExplore": true,
-  "header": "",
-  "lastUpdateTime": 1721236630980,
-  "loginUrl": "",
-  "respondTime": 28593,
-  "ruleBookInfo": {
-   "author": "class.block_txt@tag.a.2@text",
-   "coverUrl": "tag.img@src",
-   "init": "",
-   "intro": "class.intro_info@text",
-   "kind": "class.block_txt@tag.a.3@text",
-   "lastChapter": "class.block_txt@tag.a.-1@text",
-   "name": "tag.h1@text",
-   "tocUrl": "class.ablum_read.0@tag.a.1@href",
-   "wordCount": "class.block_txt@tag.p.5@text##更新："
-  },
-  "ruleContent": {
-   "content": "id.nr1@html##$##❎",
-   "nextContentUrl": "text.下一页@href",
-   "replaceRegex": "##\\s*❎\\s*"
-  },
-  "ruleExplore": {
-   "bookList": ""
-  },
-  "ruleSearch": {
-   "author": "tag.p.2@tag.a@text",
-   "bookList": "class.cover@class.block",
-   "bookUrl": "tag.a.0@href",
-   "coverUrl": "tag.a.0@href@js:\nvar id = result.match(/\\/(\\d+)\\.?/)[1];\n'/files/article/image/'+parseInt(id/1000)+'/'+id+'/'+id+'s.jpg';",
-   "intro": "",
-   "kind": "tag.p.3@tag.a@text",
-   "lastChapter": "tag.p.-1@text##最新：",
-   "name": "tag.h2@text"
-  },
-  "ruleToc": {
-   "chapterList": "class.chapter@li@a",
-   "chapterName": "text",
-   "chapterUrl": "href",
-   "nextTocUrl": "option!0:1:2@value"
-  },
-  "searchUrl": "/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"s={{key}}&submit=搜索&type=articlename\"\n}",
-  "weight": 0,
-  "adult": true
- },
- {
-  "bookSourceComment": "",
-  "bookSourceGroup": "成人书源",
   "bookSourceName": "🎃PO18文学🎃#4",
   "bookSourceTimeout": 749,
   "bookSourceType": 0,
@@ -403,58 +349,6 @@
   "adult": true
  },
  {
-  "bookSourceComment": "",
-  "bookSourceGroup": "成人书源",
-  "bookSourceName": "肉文NP#2",
-  "bookSourceType": 0,
-  "bookSourceUrl": "https://www.rouwennp.org",
-  "customOrder": 1704,
-  "enabled": true,
-  "enabledCookieJar": false,
-  "enabledExplore": true,
-  "exploreUrl": "玄幻奇幻::/xuanhuan/{{page}}.html\n仙侠修真::/xianxia/{{page}}.html\n穿越历史::/lishi/{{page}}.html\n都市言情::/dushi/{{page}}.html\n科幻网游::/kehuan/{{page}}.html\n精品其他::/jingpin/{{page}}.html\n总点击榜::https://www.rouwennp.org/top_allvisit/{{page}}.html\n月点击榜::https://www.rouwennp.org/top_monthvisit/{{page}}.html\n总推荐榜::https://www.rouwennp.org/top_allvote/{{page}}.html\n月推荐榜::https://www.rouwennp.org/top_monthvote/{{page}}.html\n总月票榜::https://www.rouwennp.org/top_allvipvote/{{page}}.html\n本月票榜::https://www.rouwennp.org/top_monthvipvote/{{page}}.html\n总鲜花榜::https://www.rouwennp.org/top_allflower/{{page}}.html\n月鲜花榜::https://www.rouwennp.org/top_monthflower/{{page}}.html\n月勤更榜::https://www.rouwennp.org/top_monthwords/{{page}}.html",
-  "lastUpdateTime": 0,
-  "respondTime": 5251,
-  "ruleBookInfo": {
-   "author": "class.g_col_8 pr@tag.strong.0@text",
-   "init": "",
-   "intro": "class.det-abt@html",
-   "kind": "class.mb15 ell _tags pt2@tag.span!0@text",
-   "lastChapter": "class.fs16 c_strong@a@text",
-   "name": "class.g_col_8 pr@h1@text"
-  },
-  "ruleContent": {
-   "content": "id.TextContent@html"
-  },
-  "ruleExplore": {
-   "author": "tag.span.0@text",
-   "bookList": "class.lst-item",
-   "bookUrl": "tag.a.0@href",
-   "coverUrl": "img@_src",
-   "intro": "tag.a.-1@text",
-   "kind": "tag.span.1@text",
-   "name": "h2@text"
-  },
-  "ruleSearch": {
-   "author": "tag.em@tag.span.1@text",
-   "bookList": "class.ser-ret@li",
-   "bookUrl": "tag.a.0@href",
-   "coverUrl": "img@_src",
-   "intro": "tag.p.0@text",
-   "kind": "tag.em@tag.span.0@text",
-   "lastChapter": "tag.p.-1@a@text",
-   "name": "h3@text"
-  },
-  "ruleToc": {
-   "chapterList": "id.chapterList@li@a",
-   "chapterName": "text",
-   "chapterUrl": "href"
-  },
-  "searchUrl": "https://www.rouwennp.org/search.html,{\n  \"body\": \"searchkey={{key}}\",\n  \"method\": \"POST\"\n}",
-  "weight": 0,
-  "adult": true
- },
- {
   "bookSourceComment": "// Error: timeout\n\n同站：https://m.po18vip.me/#🚀\n新御书屋 https://m.yswnovel.com\n 肉宅屋    https://m.rouzhaiwu.info\n寂寞书库 https://m.jimoshuku.com",
   "bookSourceGroup": "成人书源",
   "bookSourceName": "🔞寂寞书库",
@@ -525,6 +419,111 @@
  {
   "bookSourceComment": "",
   "bookSourceGroup": "成人书源",
+  "bookSourceName": "耽美小说",
+  "bookSourceType": 0,
+  "bookSourceUrl": "https://m.dmx5.cc",
+  "bookUrlPattern": "",
+  "customOrder": 1700,
+  "enabled": true,
+  "enabledCookieJar": true,
+  "enabledExplore": true,
+  "header": "",
+  "lastUpdateTime": 1721236630980,
+  "loginUrl": "",
+  "respondTime": 28593,
+  "ruleBookInfo": {
+   "author": "class.block_txt@tag.a.2@text",
+   "coverUrl": "tag.img@src",
+   "init": "",
+   "intro": "class.intro_info@text",
+   "kind": "class.block_txt@tag.a.3@text",
+   "lastChapter": "class.block_txt@tag.a.-1@text",
+   "name": "tag.h1@text",
+   "tocUrl": "class.ablum_read.0@tag.a.1@href",
+   "wordCount": "class.block_txt@tag.p.5@text##更新："
+  },
+  "ruleContent": {
+   "content": "id.nr1@html##$##❎",
+   "nextContentUrl": "text.下一页@href",
+   "replaceRegex": "##\\s*❎\\s*"
+  },
+  "ruleExplore": {
+   "bookList": ""
+  },
+  "ruleSearch": {
+   "author": "tag.p.2@tag.a@text",
+   "bookList": "class.cover@class.block",
+   "bookUrl": "tag.a.0@href",
+   "coverUrl": "tag.a.0@href@js:\nvar id = result.match(/\\/(\\d+)\\.?/)[1];\n'/files/article/image/'+parseInt(id/1000)+'/'+id+'/'+id+'s.jpg';",
+   "intro": "",
+   "kind": "tag.p.3@tag.a@text",
+   "lastChapter": "tag.p.-1@text##最新：",
+   "name": "tag.h2@text"
+  },
+  "ruleToc": {
+   "chapterList": "class.chapter@li@a",
+   "chapterName": "text",
+   "chapterUrl": "href",
+   "nextTocUrl": "option!0:1:2@value"
+  },
+  "searchUrl": "/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"s={{key}}&submit=搜索&type=articlename\"\n}",
+  "weight": 0,
+  "adult": true
+ },
+ {
+  "bookSourceComment": "原地址：https://www.po18v.com\n//同站：https://www.po18r.com\n新御书屋 https://www.myushuwu.me ",
+  "bookSourceGroup": "成人书源",
+  "bookSourceName": "🔞PO18文学32",
+  "bookSourceType": 0,
+  "bookSourceUrl": "https://www.powenwu15.com",
+  "customButton": false,
+  "customOrder": 1801,
+  "enabled": true,
+  "enabledCookieJar": false,
+  "enabledExplore": true,
+  "eventListener": false,
+  "exploreUrl": "[{\"title\":\"分类\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},\n{\"title\":\"玄幻奇幻\",\"url\":\"/xuanhuan/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"仙侠修真\",\"url\":\"/xianxia/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"都市言情\",\"url\":\"/dushi/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"穿越历史\",\"url\":\"/lishi/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"科幻网游\",\"url\":\"/kehuan/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"精品其他\",\"url\":\"/jingpin/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"排行\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},\n{\"title\":\"总点击榜\",\"url\":\"/top_allvisit/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"月点击榜\",\"url\":\"/top_monthvisit/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"总推荐榜\",\"url\":\"/top_allvote/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"月推荐榜\",\"url\":\"/top_monthvote/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"总月票榜\",\"url\":\"/top_allvipvote/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"本月票榜\",\"url\":\"/top_monthvipvote/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"总鲜花榜\",\"url\":\"/top_allflower/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"月鲜花榜\",\"url\":\"/top_monthflower/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"月勤更榜\",\"url\":\"/top_monthwords/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"最近更新\",\"url\":\"/top_lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"最新入库\",\"url\":\"/top_postdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"最新上架\",\"url\":\"/top_signtime/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"收藏榜\",\"url\":\"/top_goodnum/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"字数榜\",\"url\":\"/top_words/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"新书榜\",\"url\":\"/top_newhot/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}}]",
+  "lastUpdateTime": 1785668422089,
+  "respondTime": 10081,
+  "ruleBookInfo": {
+   "author": "class.g_col_8 pr@tag.p@strong.0@tag.span@text",
+   "coverUrl": "class.cover g_col_4@class.g_thumb@tag.img@src",
+   "intro": "class.g_col_8 pr@tag.div@tag.p@text",
+   "kind": "class.g_col_8 pr@tag.p@strong.1@tag.span@text",
+   "lastChapter": "class.fs16 c_strong@tag.a@text",
+   "name": "class.g_col_8 pr@h1@text"
+  },
+  "ruleContent": {
+   "content": "id.TextContent@html"
+  },
+  "ruleExplore": {
+   "bookList": "class.g_col_6",
+   "bookUrl": "class.lst-item pr lh1d5@tag.a@href",
+   "coverUrl": "img@src",
+   "name": "class.c_strong@tag.h2@text"
+  },
+  "ruleSearch": {
+   "author": "tag.li.0@tag.em.0@tag.span.1@text",
+   "bookList": "id.hism",
+   "bookUrl": "tag.a.0@href",
+   "coverUrl": "tag.a.0@tag.img@_src",
+   "intro": "tag.li.0@tag.p.0@text",
+   "kind": "tag.li.0@tag.em.0@tag.span.0@text",
+   "lastChapter": "tag.li.0@tag.p.1@tag.span.0@text",
+   "name": "tag.li.0@tag.h3.0@text"
+  },
+  "ruleToc": {
+   "chapterList": "class.f_mr fs16 det-con-ol oh@class.inline mb20@tag.li@tag.a",
+   "chapterName": "text##Ｐò-1⒏ＣOм",
+   "chapterUrl": "href"
+  },
+  "searchUrl": "/search.html,{\n\"charset\": \"utf-8\",\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}\"\n}",
+  "weight": 0,
+  "adult": true
+ },
+ {
+  "bookSourceComment": "",
+  "bookSourceGroup": "成人书源",
   "bookSourceName": "🚬 PO18文学",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.po18vip.me/",
@@ -588,134 +587,6 @@
   },
   "searchUrl": "https://m.po18vip.me/modules/article/search.php,{\n'charset':'utf-8',\n'method':'POST',\n'body':'searchkey={{key}}'\n}",
   "weight": 0,
-  "adult": true
- },
- {
-  "bookSourceComment": "原地址：https://www.po18v.com\n//同站：https://www.po18r.com\n新御书屋 https://www.myushuwu.me ",
-  "bookSourceGroup": "成人书源",
-  "bookSourceName": "🔞PO18文学32",
-  "bookSourceType": 0,
-  "bookSourceUrl": "https://www.powenwu15.com",
-  "customButton": false,
-  "customOrder": 1801,
-  "enabled": true,
-  "enabledCookieJar": false,
-  "enabledExplore": true,
-  "eventListener": false,
-  "exploreUrl": "[{\"title\":\"分类\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},\n{\"title\":\"玄幻奇幻\",\"url\":\"/xuanhuan/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"仙侠修真\",\"url\":\"/xianxia/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"都市言情\",\"url\":\"/dushi/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"穿越历史\",\"url\":\"/lishi/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"科幻网游\",\"url\":\"/kehuan/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"精品其他\",\"url\":\"/jingpin/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"排行\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},\n{\"title\":\"总点击榜\",\"url\":\"/top_allvisit/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"月点击榜\",\"url\":\"/top_monthvisit/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"总推荐榜\",\"url\":\"/top_allvote/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"月推荐榜\",\"url\":\"/top_monthvote/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"总月票榜\",\"url\":\"/top_allvipvote/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"本月票榜\",\"url\":\"/top_monthvipvote/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"总鲜花榜\",\"url\":\"/top_allflower/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"月鲜花榜\",\"url\":\"/top_monthflower/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"月勤更榜\",\"url\":\"/top_monthwords/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"最近更新\",\"url\":\"/top_lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"最新入库\",\"url\":\"/top_postdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"最新上架\",\"url\":\"/top_signtime/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"收藏榜\",\"url\":\"/top_goodnum/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"字数榜\",\"url\":\"/top_words/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"新书榜\",\"url\":\"/top_newhot/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}}]",
-  "lastUpdateTime": 1785668422089,
-  "respondTime": 10081,
-  "ruleBookInfo": {
-   "author": "class.g_col_8 pr@tag.p@strong.0@tag.span@text",
-   "coverUrl": "class.cover g_col_4@class.g_thumb@tag.img@src",
-   "intro": "class.g_col_8 pr@tag.div@tag.p@text",
-   "kind": "class.g_col_8 pr@tag.p@strong.1@tag.span@text",
-   "lastChapter": "class.fs16 c_strong@tag.a@text",
-   "name": "class.g_col_8 pr@h1@text"
-  },
-  "ruleContent": {
-   "content": "id.TextContent@html"
-  },
-  "ruleExplore": {
-   "bookList": "class.g_col_6",
-   "bookUrl": "class.lst-item pr lh1d5@tag.a@href",
-   "coverUrl": "img@src",
-   "name": "class.c_strong@tag.h2@text"
-  },
-  "ruleSearch": {
-   "author": "tag.li.0@tag.em.0@tag.span.1@text",
-   "bookList": "id.hism",
-   "bookUrl": "tag.a.0@href",
-   "coverUrl": "tag.a.0@tag.img@_src",
-   "intro": "tag.li.0@tag.p.0@text",
-   "kind": "tag.li.0@tag.em.0@tag.span.0@text",
-   "lastChapter": "tag.li.0@tag.p.1@tag.span.0@text",
-   "name": "tag.li.0@tag.h3.0@text"
-  },
-  "ruleToc": {
-   "chapterList": "class.f_mr fs16 det-con-ol oh@class.inline mb20@tag.li@tag.a",
-   "chapterName": "text##Ｐò-1⒏ＣOм",
-   "chapterUrl": "href"
-  },
-  "searchUrl": "/search.html,{\n\"charset\": \"utf-8\",\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}\"\n}",
-  "weight": 0,
-  "adult": true
- },
- {
-  "bookSourceComment": "",
-  "bookSourceGroup": "成人书源",
-  "bookSourceName": "po18文学",
-  "bookSourceType": 0,
-  "bookSourceUrl": "https://wap.po18.work/",
-  "bookUrlPattern": "",
-  "concurrentRate": "",
-  "coverDecodeJs": "",
-  "customOrder": 1644,
-  "enabled": true,
-  "enabledCookieJar": true,
-  "enabledExplore": true,
-  "exploreScreen": "",
-  "exploreUrl": "耽美::https://wap.po18.work/sort/5-{{page}}.html",
-  "header": "",
-  "lastUpdateTime": 1735294389363,
-  "loginCheckJs": "",
-  "loginUi": "",
-  "loginUrl": "",
-  "respondTime": 19593,
-  "ruleBookInfo": {
-   "author": ".author@text",
-   "canReName": "",
-   "coverUrl": ".fm@tag.img@src",
-   "init": "",
-   "intro": ".intro@textNodes",
-   "kind": ".markbtn@tag.span@tag.a@text",
-   "lastChapter": ".lastchapter.1@tag.a@text",
-   "name": ".article@tag.h1@text",
-   "tocUrl": "",
-   "wordCount": "0"
-  },
-  "ruleContent": {
-   "content": ".content@html",
-   "imageStyle": "",
-   "nextContentUrl": "text.下一页@href",
-   "replaceRegex": "##《{{book.name}}》",
-   "sourceRegex": "",
-   "webJs": ""
-  },
-  "ruleExplore": {
-   "author": ".author@text",
-   "bookList": ".topul@tag.li",
-   "bookUrl": "tag.a.0@href",
-   "coverUrl": "tag.img@src",
-   "intro": "tag.p@text",
-   "kind": "",
-   "lastChapter": "",
-   "name": "tag.h2@tag.a@text",
-   "wordCount": ""
-  },
-  "ruleSearch": {
-   "author": ".author@text",
-   "bookList": ".topul@tag.li",
-   "bookUrl": "tag.a.0@href",
-   "coverUrl": "tag.img@src",
-   "intro": "tag.p.0@text",
-   "kind": "",
-   "lastChapter": "",
-   "name": "tag.h2@tag.a@text",
-   "wordCount": ""
-  },
-  "ruleToc": {
-   "chapterList": ".chapters@tag.ul@tag.li",
-   "chapterName": "tag.a@text",
-   "chapterUrl": "tag.a@href",
-   "isVip": "",
-   "isVolume": "",
-   "nextTocUrl": ".pagelist@tag.li@tag.a@href",
-   "updateTime": ""
-  },
-  "searchUrl": "https://wap.po18.work/s.php,{\n \"body\": \"searchkey={{key}}&page={{page}}\",\n \"method\": \"POST\"\n}",
-  "variableComment": "",
-  "weight": -5,
   "adult": true
  }
 ]

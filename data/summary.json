@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-19T22:57:58Z",
- "candidates": 2355,
- "checked": 2355,
- "usable": 49,
- "adultUsable": 9,
+ "generatedAt": "2026-12-20T23:14:40Z",
+ "candidates": 2376,
+ "checked": 2376,
+ "usable": 48,
+ "adultUsable": 10,
  "codes": {
-  "DEAD": 1203,
-  "NO_RESULT": 664,
-  "RULE_STALE": 272,
-  "BLOCKED_CF": 161,
-  "OK": 49,
+  "DEAD": 1240,
+  "NO_RESULT": 656,
+  "RULE_STALE": 268,
+  "BLOCKED_CF": 158,
+  "OK": 48,
   "SHORT": 4,
   "ERROR": 2
  },
- "adultCandidates": 202,
- "adultOk": 9,
+ "adultCandidates": 218,
+ "adultOk": 10,
  "keywords": [
   "金鳞岂是池中物",
   "诡秘之主",
   "蛊真人"
  ],
  "collections": {
-  "luanmuc-books.json": 1780,
+  "luanmuc-books.json": 1801,
   "yck-1067.json": 164,
   "yiove-xingchen.json": 411
  },
  "byAdultHit": {
-  "no": 43,
+  "no": 42,
   "adult": 6
  },
  "goldenHits": 6,
- "goldenRejected": 52
+ "goldenRejected": 51
 }

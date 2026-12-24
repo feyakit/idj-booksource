@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:56:42Z",
+  "updatedAt": "2026-12-23T23:51:04Z",
   "note": "上游合集清单。sync.py 按这里的 url 原样镜像到 upstream/ 下同名文件，再跑四步验证重建 curated。",
   "collections": [
     {
@@ -11,7 +11,7 @@
       "count": 459,
       "bytes": 4849198,
       "sha256": "ba5bd2c0cb7177cfe77001086f29c0177a5118537b3f3728c5df2c726a8ad441",
-      "fetchedAt": "2026-12-22T23:56:41Z"
+      "fetchedAt": "2026-12-23T23:51:02Z"
     },
     {
       "file": "yiove-xingchen.json",
@@ -21,7 +21,7 @@
       "count": 970,
       "bytes": 5066385,
       "sha256": "7854ed6202e75659ce40f297e364b53c8d0409adfde319d2477be63cb16a778b",
-      "fetchedAt": "2026-12-22T23:56:41Z"
+      "fetchedAt": "2026-12-23T23:51:03Z"
     },
     {
       "file": "luanmuc-books.json",
@@ -29,9 +29,9 @@
       "url": "https://raw.githubusercontent.com/luanmuc/legado-book-sources/main/books.json",
       "note": "每日维护的整理版书源库，分组含「成人书源」237 条，是本次成人向覆盖的主要来源",
       "count": 1913,
-      "bytes": 11133127,
-      "sha256": "f3c57767cf09ae14502952e15edcc7131ac82dcfa8710adc4159538494db7073",
-      "fetchedAt": "2026-12-22T23:56:42Z"
+      "bytes": 11159901,
+      "sha256": "3b8601656582afa87c14f41eff9e099c75e02f937fbb535dd71e043237f9ee2e",
+      "fetchedAt": "2026-12-23T23:51:04Z"
     }
   ]
 }

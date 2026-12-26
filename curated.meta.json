@@ -30,15 +30,37 @@
   "matchedKeyword": "诡秘之主",
   "book": {
    "name": "[诡秘之主] 并依靠废物存活至今",
-   "introLen": 96,
+   "introLen": 100,
    "detailUrl": "https://m.biquge.one/101_101584/",
    "author": "其他类型 | 作者：冥河摆渡者",
    "siteAuthor": ""
   },
-  "chapters": 87,
-  "contentChars": 1863,
+  "chapters": 76,
+  "contentChars": 2357,
   "hits": {
    "诡秘之主": 6
+  },
+  "golden": false
+ },
+ {
+  "name": "笔趣阁64",
+  "url": "http://www.xinbqg.com/",
+  "group": "笔趣阁类",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主",
+   "introLen": 174,
+   "detailUrl": "http://www.iinbqg.com/32/32963/",
+   "author": "爱潜水的乌贼",
+   "siteAuthor": "作    者：爱潜水的乌贼"
+  },
+  "chapters": 400,
+  "contentChars": 2463,
+  "hits": {
+   "诡秘之主": 8,
+   "蛊真人": 6
   },
   "golden": false
  },
@@ -391,27 +413,6 @@
   "golden": false
  },
  {
-  "name": "奇书网小",
-  "url": "https://www.qishuxia.com",
-  "group": "综合其他",
-  "adult": false,
-  "collection": "luanmuc-books.json",
-  "matchedKeyword": "诡秘之主",
-  "book": {
-   "name": "诡秘之主：星之彩",
-   "introLen": 114,
-   "detailUrl": "https://www.qishuxia.com/book/404597/",
-   "author": "森火地岩",
-   "siteAuthor": "森火地岩"
-  },
-  "chapters": 95,
-  "contentChars": 1396,
-  "hits": {
-   "诡秘之主": 8
-  },
-  "golden": false
- },
- {
   "name": "奇书网书1",
   "url": "http://www.xqishuta.com/",
   "group": "综合其他",
@@ -434,23 +435,23 @@
   "golden": false
  },
  {
-  "name": "御书屋书",
-  "url": "https://m.eyushuwu.com",
+  "name": "奇书网小",
+  "url": "https://www.qishuxia.com",
   "group": "综合其他",
   "adult": false,
   "collection": "luanmuc-books.json",
   "matchedKeyword": "诡秘之主",
   "book": {
-   "name": "[诡秘之主] 并依靠废物存活至今",
-   "introLen": 4,
-   "detailUrl": "https://m.eyushuwu.com/128/128698/",
-   "author": "冥河摆渡者",
-   "siteAuthor": "冥河摆渡者"
+   "name": "诡秘之主：星之彩",
+   "introLen": 114,
+   "detailUrl": "https://www.qishuxia.com/book/404597/",
+   "author": "森火地岩",
+   "siteAuthor": "森火地岩"
   },
-  "chapters": 20,
-  "contentChars": 1852,
+  "chapters": 95,
+  "contentChars": 1396,
   "hits": {
-   "诡秘之主": 7
+   "诡秘之主": 8
   },
   "golden": false
  },
@@ -473,6 +474,27 @@
   "hits": {
    "诡秘之主": 11,
    "蛊真人": 6
+  },
+  "golden": false
+ },
+ {
+  "name": "御书屋书",
+  "url": "https://m.eyushuwu.com",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 4,
+   "detailUrl": "https://m.eyushuwu.com/128/128698/",
+   "author": "冥河摆渡者",
+   "siteAuthor": "冥河摆渡者"
+  },
+  "chapters": 20,
+  "contentChars": 1852,
+  "hits": {
+   "诡秘之主": 7
   },
   "golden": false
  },
@@ -543,27 +565,6 @@
   "golden": false
  },
  {
-  "name": "新御书屋5",
-  "url": "https://wap.xyushuwu11.com",
-  "group": "综合其他",
-  "adult": false,
-  "collection": "luanmuc-books.json",
-  "matchedKeyword": "诡秘之主",
-  "book": {
-   "name": "[诡秘之主] 并依靠废物存活至今",
-   "introLen": 96,
-   "detailUrl": "https://wap.xyushuwu11.com/book/94711.html",
-   "author": "/  冥河摆渡者",
-   "siteAuthor": "同人 / 冥河摆渡者"
-  },
-  "chapters": 87,
-  "contentChars": 1852,
-  "hits": {
-   "诡秘之主": 6
-  },
-  "golden": false
- },
- {
   "name": "新御书屋3",
   "url": "https://m.yswnovel.com",
   "group": "综合其他",
@@ -579,6 +580,27 @@
   },
   "chapters": 20,
   "contentChars": 1850,
+  "hits": {
+   "诡秘之主": 6
+  },
+  "golden": false
+ },
+ {
+  "name": "新御书屋5",
+  "url": "https://wap.xyushuwu11.com",
+  "group": "综合其他",
+  "adult": false,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 96,
+   "detailUrl": "https://wap.xyushuwu11.com/book/94711.html",
+   "author": "/  冥河摆渡者",
+   "siteAuthor": "同人 / 冥河摆渡者"
+  },
+  "chapters": 87,
+  "contentChars": 1852,
   "hits": {
    "诡秘之主": 6
   },
@@ -716,28 +738,6 @@
   "golden": false
  },
  {
-  "name": "天式从横",
-  "url": "https://m.po18wx.com",
-  "group": "成人书源",
-  "adult": true,
-  "collection": "luanmuc-books.json",
-  "matchedKeyword": "金鳞岂是池中物",
-  "book": {
-   "name": "金鳞岂是池中物",
-   "introLen": 433,
-   "detailUrl": "https://m.po18wx.com/novel/21337.html",
-   "author": "肉书屋",
-   "siteAuthor": ""
-  },
-  "chapters": 125,
-  "contentChars": 12702,
-  "hits": {
-   "金鳞岂是池中物": 1,
-   "诡秘之主": 7
-  },
-  "golden": true
- },
- {
   "name": "新御书屋6",
   "url": "https://m.yushuwu.club",
   "group": "成人书源",
@@ -760,45 +760,44 @@
   "golden": true
  },
  {
+  "name": "天式从横",
+  "url": "https://m.po18wx.com",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "金鳞岂是池中物",
+  "book": {
+   "name": "金鳞岂是池中物",
+   "introLen": 433,
+   "detailUrl": "https://m.po18wx.com/novel/21337.html",
+   "author": "肉书屋",
+   "siteAuthor": ""
+  },
+  "chapters": 125,
+  "contentChars": 12702,
+  "hits": {
+   "金鳞岂是池中物": 1,
+   "诡秘之主": 7
+  },
+  "golden": true
+ },
+ {
   "name": "新御书屋7",
   "url": "https://m.ayushuwu.com/",
   "group": "成人书源",
   "adult": true,
   "collection": "luanmuc-books.json",
-  "matchedKeyword": "诡秘之主",
+  "matchedKeyword": "蛊真人",
   "book": {
-   "name": "[诡秘之主] 并依靠废物存活至今",
-   "introLen": 222,
-   "detailUrl": "https://m.ayushuwu.com/book/59495.html",
-   "author": "冥河摆渡者",
-   "siteAuthor": "作者：冥河摆渡者"
+   "name": "无限血核",
+   "introLen": 75,
+   "detailUrl": "https://m.ayushuwu.com/book/44500.html",
+   "author": "蛊真人",
+   "siteAuthor": "作者：蛊真人"
   },
   "chapters": 20,
-  "contentChars": 1850,
-  "hits": {
-   "诡秘之主": 5
-  },
-  "golden": false
- },
- {
-  "name": "🎃PO18文学🎃#2",
-  "url": "https://m.po18as.com",
-  "group": "成人书源",
-  "adult": true,
-  "collection": "luanmuc-books.json",
-  "matchedKeyword": "诡秘之主",
-  "book": {
-   "name": "[诡秘之主] 并依靠废物存活至今",
-   "introLen": 96,
-   "detailUrl": "https://m.po18as.com/100268.html",
-   "author": "冥河摆渡者",
-   "siteAuthor": "作者：冥河摆渡者"
-  },
-  "chapters": 20,
-  "contentChars": 1850,
-  "hits": {
-   "诡秘之主": 6
-  },
+  "contentChars": 2533,
+  "hits": {},
   "golden": false
  },
  {
@@ -819,27 +818,6 @@
   "contentChars": 1850,
   "hits": {
    "诡秘之主": 6
-  },
-  "golden": false
- },
- {
-  "name": "bl书阁🎃",
-  "url": "https://www.blshuge.com",
-  "group": "成人书源",
-  "adult": true,
-  "collection": "luanmuc-books.json",
-  "matchedKeyword": "诡秘之主",
-  "book": {
-   "name": "在各个世界当团宠崽崽",
-   "introLen": 98,
-   "detailUrl": "https://www.blshuge.com/book/98459",
-   "author": "",
-   "siteAuthor": "作者：花白月下樱"
-  },
-  "chapters": 343,
-  "contentChars": 3010,
-  "hits": {
-   "诡秘之主": 5
   },
   "golden": false
  },
@@ -883,6 +861,48 @@
   "contentChars": 1850,
   "hits": {
    "诡秘之主": 6
+  },
+  "golden": false
+ },
+ {
+  "name": "🎃PO18文学🎃#2",
+  "url": "https://m.po18as.com",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "[诡秘之主] 并依靠废物存活至今",
+   "introLen": 96,
+   "detailUrl": "https://m.po18as.com/100268.html",
+   "author": "冥河摆渡者",
+   "siteAuthor": "作者：冥河摆渡者"
+  },
+  "chapters": 20,
+  "contentChars": 1850,
+  "hits": {
+   "诡秘之主": 6
+  },
+  "golden": false
+ },
+ {
+  "name": "🔞PO文屋2",
+  "url": "https://www.powenwu1.com/",
+  "group": "成人书源",
+  "adult": true,
+  "collection": "luanmuc-books.json",
+  "matchedKeyword": "诡秘之主",
+  "book": {
+   "name": "诡秘之主：星之彩",
+   "introLen": 369,
+   "detailUrl": "https://www.powenwu1.com/249/249643.html",
+   "author": "佚名",
+   "siteAuthor": ""
+  },
+  "chapters": 69,
+  "contentChars": 2357,
+  "hits": {
+   "诡秘之主": 12
   },
   "golden": false
  },

@@ -66,53 +66,6 @@
   "adult": true
  },
  {
-  "bookSourceGroup": "成人书源",
-  "bookSourceName": "新御书屋6",
-  "bookSourceType": 0,
-  "bookSourceUrl": "https://m.yushuwu.club",
-  "customButton": false,
-  "customOrder": 1676,
-  "enabled": true,
-  "enabledCookieJar": true,
-  "enabledExplore": true,
-  "eventListener": false,
-  "exploreUrl": "[{\"title\":\"全部\",\"url\":\"/wapsort/0_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"玄幻\",\"url\":\"/wapsort/1_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"武侠\",\"url\":\"/wapsort/2_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"言情\",\"url\":\"/wapsort/3_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"穿越\",\"url\":\"/wapsort/4_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"都市\",\"url\":\"/wapsort/5_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"科幻\",\"url\":\"/wapsort/6_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"网游\",\"url\":\"/wapsort/7_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"恐怖\",\"url\":\"/wapsort/8_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"耽美\",\"url\":\"/wapsort/9_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"校园\",\"url\":\"/wapsort/10_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"高辣\",\"url\":\"/wapsort/11_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"腹黑\",\"url\":\"/wapsort/12_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"种田\",\"url\":\"/wapsort/13_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"高干\",\"url\":\"/wapsort/14_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"百合\",\"url\":\"/wapsort/15_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"其他\",\"url\":\"/wapsort/16_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"  \",\"url\":\"  \",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}}]",
-  "header": "{\"User-Agent\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\"}",
-  "lastUpdateTime": 1787170048953,
-  "respondTime": 21280,
-  "ruleBookInfo": {
-   "author": "h2.-1@text",
-   "intro": "[style=\"padding:5px;font-size:12px;color:#666; line-height:auto\"]@html",
-   "kind": ".article_info_td@div.1@a@text",
-   "lastChapter": "[style=\"height:25px; overflow:hidden\"]@a@text",
-   "name": "[style=\"background:none;\"]@text",
-   "tocUrl": "[style=\"color:red;\"]@href"
-  },
-  "ruleContent": {
-   "content": "id.nr1@html"
-  },
-  "ruleExplore": {
-   "coverUrl": "@js:'https://img.gb84.com/image/1/1024/1024s.jpg'"
-  },
-  "ruleSearch": {
-   "author": "p.0@strong@text",
-   "bookList": ".common-bookele",
-   "bookUrl": "a@href",
-   "coverUrl": "@js:'https://img.gb84.com/image/1/1024/1024s.jpg'",
-   "intro": ".abstract@html",
-   "kind": ".lastupdate@text##栏目：|更新时间：",
-   "name": ".articlename@text||h3@a@text"
-  },
-  "ruleToc": {
-   "chapterList": "ul@li",
-   "chapterName": "tag.a@text",
-   "chapterUrl": "tag.a@href"
-  },
-  "searchUrl": "/s.php,{\n  \"body\": \"type=articlename&s={{key}}\",\n  \"charset\": \"utf-8\",\n  \"method\": \"POST\"\n}",
-  "weight": 0,
-  "adult": true
- },
- {
   "bookSourceComment": "",
   "bookSourceGroup": "成人书源",
   "bookSourceName": "天式从横",
@@ -160,6 +113,112 @@
    "chapterUrl": "a@href"
   },
   "searchUrl": "https://m.po18wx.com/s.php,{\n\"method\": \"POST\",\n\"body\": \"s={{key}}&type=articlename\"\n}",
+  "weight": 0,
+  "adult": true
+ },
+ {
+  "bookSourceGroup": "成人书源",
+  "bookSourceName": "新御书屋6",
+  "bookSourceType": 0,
+  "bookSourceUrl": "https://m.yushuwu.club",
+  "customButton": false,
+  "customOrder": 1676,
+  "enabled": true,
+  "enabledCookieJar": true,
+  "enabledExplore": true,
+  "eventListener": false,
+  "exploreUrl": "[{\"title\":\"全部\",\"url\":\"/wapsort/0_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"玄幻\",\"url\":\"/wapsort/1_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"武侠\",\"url\":\"/wapsort/2_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"言情\",\"url\":\"/wapsort/3_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"穿越\",\"url\":\"/wapsort/4_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"都市\",\"url\":\"/wapsort/5_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"科幻\",\"url\":\"/wapsort/6_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"网游\",\"url\":\"/wapsort/7_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"恐怖\",\"url\":\"/wapsort/8_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"耽美\",\"url\":\"/wapsort/9_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"校园\",\"url\":\"/wapsort/10_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"高辣\",\"url\":\"/wapsort/11_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"腹黑\",\"url\":\"/wapsort/12_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"种田\",\"url\":\"/wapsort/13_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"高干\",\"url\":\"/wapsort/14_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"百合\",\"url\":\"/wapsort/15_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"其他\",\"url\":\"/wapsort/16_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"  \",\"url\":\"  \",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}}]",
+  "header": "{\"User-Agent\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\"}",
+  "lastUpdateTime": 1787170048953,
+  "respondTime": 21280,
+  "ruleBookInfo": {
+   "author": "h2.-1@text",
+   "intro": "[style=\"padding:5px;font-size:12px;color:#666; line-height:auto\"]@html",
+   "kind": ".article_info_td@div.1@a@text",
+   "lastChapter": "[style=\"height:25px; overflow:hidden\"]@a@text",
+   "name": "[style=\"background:none;\"]@text",
+   "tocUrl": "[style=\"color:red;\"]@href"
+  },
+  "ruleContent": {
+   "content": "id.nr1@html"
+  },
+  "ruleExplore": {
+   "coverUrl": "@js:'https://img.gb84.com/image/1/1024/1024s.jpg'"
+  },
+  "ruleSearch": {
+   "author": "p.0@strong@text",
+   "bookList": ".common-bookele",
+   "bookUrl": "a@href",
+   "coverUrl": "@js:'https://img.gb84.com/image/1/1024/1024s.jpg'",
+   "intro": ".abstract@html",
+   "kind": ".lastupdate@text##栏目：|更新时间：",
+   "name": ".articlename@text||h3@a@text"
+  },
+  "ruleToc": {
+   "chapterList": "ul@li",
+   "chapterName": "tag.a@text",
+   "chapterUrl": "tag.a@href"
+  },
+  "searchUrl": "/s.php,{\n  \"body\": \"type=articlename&s={{key}}\",\n  \"charset\": \"utf-8\",\n  \"method\": \"POST\"\n}",
+  "weight": 0,
+  "adult": true
+ },
+ {
+  "bookSourceComment": "（同站）PO18文：\nhttps://wap.po18bl.com\nhttps://m.po18sf.com\nhttps://m.txtyzw.com\nhttps://wap.po18.club\n三九书屋：https://m.sanjiushuwu.com",
+  "bookSourceGroup": "成人书源",
+  "bookSourceName": "新御书屋7",
+  "bookSourceType": 0,
+  "bookSourceUrl": "https://m.ayushuwu.com/",
+  "bookUrlPattern": "",
+  "customOrder": 1677,
+  "enabled": true,
+  "enabledCookieJar": false,
+  "enabledExplore": true,
+  "exploreUrl": "更新时间::/shuku/0/0/0/0/0/0/lastupdate/{{page}}.html\n男点击榜::/top/rank.html\n女点击榜::/top/nrank.html\n  收藏榜  ::/top/collect.html\n  推荐榜  ::/top/vote.html\n  罗曼史  ::/shuku/0/4/0/0/0/0/lastupdate/{{page}}.html\n    耽美    ::/shuku/0/5/0/0/0/0/lastupdate/{{page}}.html\n    百合    ::/shuku/0/6/0/0/0/0/lastupdate/{{page}}.html\n    同人    ::/shuku/0/7/0/0/0/0/lastupdate/{{page}}.html\n校园言情::/shuku/0/1/0/0/0/0/lastupdate/{{page}}.html\n都市言情::/shuku/0/2/0/0/0/0/lastupdate/{{page}}.html\n古代言情::/shuku/0/3/0/0/0/0/lastupdate/{{page}}.html\n奇幻玄幻::/shuku/0/8/0/0/0/0/lastupdate/{{page}}.html\n网游竞技::/shuku/0/9/0/0/0/0/lastupdate/{{page}}.html\n科幻异能::/shuku/0/10/0/0/0/0/lastupdate/{{page}}.html\n恐怖灵异::/shuku/0/11/0/0/0/0/lastupdate/{{page}}.html\n惊悚推理::/shuku/0/12/0/0/0/0/lastupdate/{{page}}.html\n武侠仙侠::/shuku/0/13/0/0/0/0/lastupdate/{{page}}.html\n历史军事::/shuku/0/14/0/0/0/0/lastupdate/{{page}}.html\n穿越重生::/shuku/0/15/0/0/0/0/lastupdate/{{page}}.html\n综合其它::/shuku/0/16/0/0/0/0/lastupdate/{{page}}.html",
+  "header": "",
+  "lastUpdateTime": 1719532752688,
+  "loginUrl": "",
+  "respondTime": 5981,
+  "ruleBookInfo": {
+   "author": ".xq_bookne@div.-5@text",
+   "coverUrl": ".lazyload.img@src",
+   "init": "",
+   "intro": ".bookintro@text",
+   "kind": ".xq_bookne@div.-4@text##类别：",
+   "lastChapter": "",
+   "name": ".xq_bookne@class.one@em@text",
+   "tocUrl": ".btn_book@a.-1@href",
+   "wordCount": ".xq_bookne@div.-2@text##字数："
+  },
+  "ruleContent": {
+   "content": "id.YiJianZhan@html"
+  },
+  "ruleExplore": {
+   "author": "",
+   "bookList": "",
+   "bookUrl": "",
+   "intro": "",
+   "kind": "",
+   "lastChapter": "",
+   "name": ""
+  },
+  "ruleSearch": {
+   "author": "class.book_other@ownText",
+   "bookList": "id.sitebox@dl",
+   "bookUrl": "h3@tag.a.0@href",
+   "checkKeyWord": "",
+   "coverUrl": "tag.img@src",
+   "intro": "class.book_des@text",
+   "kind": "class.book_other@span@text",
+   "name": "dd@h3@a.0@text"
+  },
+  "ruleToc": {
+   "chapterList": "id.readerlist@ul@li@a",
+   "chapterName": "text",
+   "chapterUrl": "href",
+   "nextTocUrl": "text.下一页@href"
+  },
+  "searchUrl": "/modules/article/search.php,{\n\"charset\": \"utf-8\",\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}&searchtype=all\"\n}",
   "weight": 0,
   "adult": true
  },
@@ -290,60 +349,6 @@
   "adult": true
  },
  {
-  "bookSourceComment": "",
-  "bookSourceGroup": "成人书源",
-  "bookSourceName": "耽美小说",
-  "bookSourceType": 0,
-  "bookSourceUrl": "https://m.dmx5.cc",
-  "bookUrlPattern": "",
-  "customOrder": 1709,
-  "enabled": true,
-  "enabledCookieJar": true,
-  "enabledExplore": true,
-  "header": "",
-  "lastUpdateTime": 1721236630980,
-  "loginUrl": "",
-  "respondTime": 28593,
-  "ruleBookInfo": {
-   "author": "class.block_txt@tag.a.2@text",
-   "coverUrl": "tag.img@src",
-   "init": "",
-   "intro": "class.intro_info@text",
-   "kind": "class.block_txt@tag.a.3@text",
-   "lastChapter": "class.block_txt@tag.a.-1@text",
-   "name": "tag.h1@text",
-   "tocUrl": "class.ablum_read.0@tag.a.1@href",
-   "wordCount": "class.block_txt@tag.p.5@text##更新："
-  },
-  "ruleContent": {
-   "content": "id.nr1@html##$##❎",
-   "nextContentUrl": "text.下一页@href",
-   "replaceRegex": "##\\s*❎\\s*"
-  },
-  "ruleExplore": {
-   "bookList": ""
-  },
-  "ruleSearch": {
-   "author": "tag.p.2@tag.a@text",
-   "bookList": "class.cover@class.block",
-   "bookUrl": "tag.a.0@href",
-   "coverUrl": "tag.a.0@href@js:\nvar id = result.match(/\\/(\\d+)\\.?/)[1];\n'/files/article/image/'+parseInt(id/1000)+'/'+id+'/'+id+'s.jpg';",
-   "intro": "",
-   "kind": "tag.p.3@tag.a@text",
-   "lastChapter": "tag.p.-1@text##最新：",
-   "name": "tag.h2@text"
-  },
-  "ruleToc": {
-   "chapterList": "class.chapter@li@a",
-   "chapterName": "text",
-   "chapterUrl": "href",
-   "nextTocUrl": "option!0:1:2@value"
-  },
-  "searchUrl": "/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"s={{key}}&submit=搜索&type=articlename\"\n}",
-  "weight": 0,
-  "adult": true
- },
- {
   "bookSourceComment": "// Error: timeout\n\n同站：https://m.po18vip.me/#🚀\n新御书屋 https://m.yswnovel.com\n 肉宅屋    https://m.rouzhaiwu.info\n寂寞书库 https://m.jimoshuku.com",
   "bookSourceGroup": "成人书源",
   "bookSourceName": "🔞寂寞书库",
@@ -408,6 +413,60 @@
    "nextTocUrl": "text.下一页@href||option@value"
   },
   "searchUrl": "/modules/article/search.php,{\n'charset':'utf-8',\n'method':'POST',\n'body':'searchkey={{key}}'\n}",
+  "weight": 0,
+  "adult": true
+ },
+ {
+  "bookSourceComment": "",
+  "bookSourceGroup": "成人书源",
+  "bookSourceName": "耽美小说",
+  "bookSourceType": 0,
+  "bookSourceUrl": "https://m.dmx5.cc",
+  "bookUrlPattern": "",
+  "customOrder": 1709,
+  "enabled": true,
+  "enabledCookieJar": true,
+  "enabledExplore": true,
+  "header": "",
+  "lastUpdateTime": 1721236630980,
+  "loginUrl": "",
+  "respondTime": 28593,
+  "ruleBookInfo": {
+   "author": "class.block_txt@tag.a.2@text",
+   "coverUrl": "tag.img@src",
+   "init": "",
+   "intro": "class.intro_info@text",
+   "kind": "class.block_txt@tag.a.3@text",
+   "lastChapter": "class.block_txt@tag.a.-1@text",
+   "name": "tag.h1@text",
+   "tocUrl": "class.ablum_read.0@tag.a.1@href",
+   "wordCount": "class.block_txt@tag.p.5@text##更新："
+  },
+  "ruleContent": {
+   "content": "id.nr1@html##$##❎",
+   "nextContentUrl": "text.下一页@href",
+   "replaceRegex": "##\\s*❎\\s*"
+  },
+  "ruleExplore": {
+   "bookList": ""
+  },
+  "ruleSearch": {
+   "author": "tag.p.2@tag.a@text",
+   "bookList": "class.cover@class.block",
+   "bookUrl": "tag.a.0@href",
+   "coverUrl": "tag.a.0@href@js:\nvar id = result.match(/\\/(\\d+)\\.?/)[1];\n'/files/article/image/'+parseInt(id/1000)+'/'+id+'/'+id+'s.jpg';",
+   "intro": "",
+   "kind": "tag.p.3@tag.a@text",
+   "lastChapter": "tag.p.-1@text##最新：",
+   "name": "tag.h2@text"
+  },
+  "ruleToc": {
+   "chapterList": "class.chapter@li@a",
+   "chapterName": "text",
+   "chapterUrl": "href",
+   "nextTocUrl": "option!0:1:2@value"
+  },
+  "searchUrl": "/s.php,{\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"body\": \"s={{key}}&submit=搜索&type=articlename\"\n}",
   "weight": 0,
   "adult": true
  }

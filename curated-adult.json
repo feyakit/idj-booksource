@@ -164,61 +164,47 @@
   "adult": true
  },
  {
-  "bookSourceComment": "（同站）PO18文：\nhttps://wap.po18bl.com\nhttps://m.po18sf.com\nhttps://m.txtyzw.com\nhttps://wap.po18.club\n三九书屋：https://m.sanjiushuwu.com",
+  "bookSourceComment": "有黄广告",
   "bookSourceGroup": "成人书源",
-  "bookSourceName": "新御书屋7",
+  "bookSourceName": "bl书阁🎃",
   "bookSourceType": 0,
-  "bookSourceUrl": "https://m.ayushuwu.com/",
-  "bookUrlPattern": "",
-  "customOrder": 1677,
+  "bookSourceUrl": "https://www.blshuge.com",
+  "customButton": false,
+  "customOrder": 1649,
   "enabled": true,
-  "enabledCookieJar": false,
+  "enabledCookieJar": true,
   "enabledExplore": true,
-  "exploreUrl": "更新时间::/shuku/0/0/0/0/0/0/lastupdate/{{page}}.html\n男点击榜::/top/rank.html\n女点击榜::/top/nrank.html\n  收藏榜  ::/top/collect.html\n  推荐榜  ::/top/vote.html\n  罗曼史  ::/shuku/0/4/0/0/0/0/lastupdate/{{page}}.html\n    耽美    ::/shuku/0/5/0/0/0/0/lastupdate/{{page}}.html\n    百合    ::/shuku/0/6/0/0/0/0/lastupdate/{{page}}.html\n    同人    ::/shuku/0/7/0/0/0/0/lastupdate/{{page}}.html\n校园言情::/shuku/0/1/0/0/0/0/lastupdate/{{page}}.html\n都市言情::/shuku/0/2/0/0/0/0/lastupdate/{{page}}.html\n古代言情::/shuku/0/3/0/0/0/0/lastupdate/{{page}}.html\n奇幻玄幻::/shuku/0/8/0/0/0/0/lastupdate/{{page}}.html\n网游竞技::/shuku/0/9/0/0/0/0/lastupdate/{{page}}.html\n科幻异能::/shuku/0/10/0/0/0/0/lastupdate/{{page}}.html\n恐怖灵异::/shuku/0/11/0/0/0/0/lastupdate/{{page}}.html\n惊悚推理::/shuku/0/12/0/0/0/0/lastupdate/{{page}}.html\n武侠仙侠::/shuku/0/13/0/0/0/0/lastupdate/{{page}}.html\n历史军事::/shuku/0/14/0/0/0/0/lastupdate/{{page}}.html\n穿越重生::/shuku/0/15/0/0/0/0/lastupdate/{{page}}.html\n综合其它::/shuku/0/16/0/0/0/0/lastupdate/{{page}}.html",
-  "header": "",
-  "lastUpdateTime": 1719532752688,
-  "loginUrl": "",
-  "respondTime": 5981,
+  "eventListener": false,
+  "exploreUrl": "[{\"title\":\"全部\",\"url\":\"/sort/0/{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.2,\"layout_flexGrow\":1}},{\"title\":\"玄幻\",\"url\":\"/sort/1/{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.2,\"layout_flexGrow\":1}},{\"title\":\"穿越\",\"url\":\"/sort/2/{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.2,\"layout_flexGrow\":1}},{\"title\":\"架空\",\"url\":\"/sort/3/{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.2,\"layout_flexGrow\":1}},{\"title\":\"都市\",\"url\":\"/sort/4/{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.2,\"layout_flexGrow\":1}},{\"title\":\"言情\",\"url\":\"/sort/5/{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.2,\"layout_flexGrow\":1}},{\"title\":\"网游\",\"url\":\"/sort/6/{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.2,\"layout_flexGrow\":1}},{\"title\":\"科幻\",\"url\":\"/sort/7/{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.2,\"layout_flexGrow\":1}},{\"title\":\"精品\",\"url\":\"/sort/8/{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.2,\"layout_flexGrow\":1}},{\"title\":\"耽美\",\"url\":\"/sort/9/{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.2,\"layout_flexGrow\":1}},{\"title\":\"  \",\"url\":\"  \",\"style\":{\"layout_flexBasisPercent\":0.2,\"layout_flexGrow\":1}},{\"title\":\"  \",\"url\":\"  \",\"style\":{\"layout_flexBasisPercent\":0.2,\"layout_flexGrow\":1}}]",
+  "lastUpdateTime": 1785668349073,
+  "respondTime": 13700,
   "ruleBookInfo": {
-   "author": ".xq_bookne@div.-5@text",
-   "coverUrl": ".lazyload.img@src",
-   "init": "",
-   "intro": ".bookintro@text",
-   "kind": ".xq_bookne@div.-4@text##类别：",
-   "lastChapter": "",
-   "name": ".xq_bookne@class.one@em@text",
-   "tocUrl": ".btn_book@a.-1@href",
-   "wordCount": ".xq_bookne@div.-2@text##字数："
+   "author": "class.p_author@text",
+   "coverUrl": "tag.img@src",
+   "intro": "id.bookintro@text",
+   "lastChapter": "id.uptime@tag.span@text",
+   "name": "class.d_title@tag.h1@text",
+   "tocUrl": "text.更多目录@href"
   },
   "ruleContent": {
-   "content": "id.YiJianZhan@html"
+   "content": "id.TextContent@html"
   },
-  "ruleExplore": {
-   "author": "",
-   "bookList": "",
-   "bookUrl": "",
-   "intro": "",
-   "kind": "",
-   "lastChapter": "",
-   "name": ""
-  },
+  "ruleExplore": {},
   "ruleSearch": {
-   "author": "class.book_other@ownText",
-   "bookList": "id.sitebox@dl",
-   "bookUrl": "h3@tag.a.0@href",
-   "checkKeyWord": "",
-   "coverUrl": "tag.img@src",
+   "bookList": "id.nr||id.sitebox@dl",
+   "bookUrl": "a@href",
+   "coverUrl": "tag.img@_src",
    "intro": "class.book_des@text",
-   "kind": "class.book_other@span@text",
-   "name": "dd@h3@a.0@text"
+   "kind": "span.0:1@text",
+   "lastChapter": "a.-1@text",
+   "name": "h3@a.-1@text"
   },
   "ruleToc": {
-   "chapterList": "id.readerlist@ul@li@a",
-   "chapterName": "text",
-   "chapterUrl": "href",
-   "nextTocUrl": "text.下一页@href"
+   "chapterList": "class.chaw_c@tag.li",
+   "chapterName": "tag.a@text",
+   "chapterUrl": "tag.a@href"
   },
-  "searchUrl": "/modules/article/search.php,{\n\"charset\": \"utf-8\",\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}&searchtype=all\"\n}",
+  "searchUrl": "/modules/article/search.php,{\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}\"\n}",
   "weight": 0,
   "adult": true
  },
@@ -413,6 +399,65 @@
    "nextTocUrl": "text.下一页@href||option@value"
   },
   "searchUrl": "/modules/article/search.php,{\n'charset':'utf-8',\n'method':'POST',\n'body':'searchkey={{key}}'\n}",
+  "weight": 0,
+  "adult": true
+ },
+ {
+  "bookSourceComment": "（同站）PO18文：\nhttps://wap.po18bl.com\nhttps://m.po18sf.com\nhttps://m.txtyzw.com\nhttps://wap.po18.club\n三九书屋：https://m.sanjiushuwu.com",
+  "bookSourceGroup": "成人书源",
+  "bookSourceName": "新御书屋7",
+  "bookSourceType": 0,
+  "bookSourceUrl": "https://m.ayushuwu.com/",
+  "bookUrlPattern": "",
+  "customOrder": 1677,
+  "enabled": true,
+  "enabledCookieJar": false,
+  "enabledExplore": true,
+  "exploreUrl": "更新时间::/shuku/0/0/0/0/0/0/lastupdate/{{page}}.html\n男点击榜::/top/rank.html\n女点击榜::/top/nrank.html\n  收藏榜  ::/top/collect.html\n  推荐榜  ::/top/vote.html\n  罗曼史  ::/shuku/0/4/0/0/0/0/lastupdate/{{page}}.html\n    耽美    ::/shuku/0/5/0/0/0/0/lastupdate/{{page}}.html\n    百合    ::/shuku/0/6/0/0/0/0/lastupdate/{{page}}.html\n    同人    ::/shuku/0/7/0/0/0/0/lastupdate/{{page}}.html\n校园言情::/shuku/0/1/0/0/0/0/lastupdate/{{page}}.html\n都市言情::/shuku/0/2/0/0/0/0/lastupdate/{{page}}.html\n古代言情::/shuku/0/3/0/0/0/0/lastupdate/{{page}}.html\n奇幻玄幻::/shuku/0/8/0/0/0/0/lastupdate/{{page}}.html\n网游竞技::/shuku/0/9/0/0/0/0/lastupdate/{{page}}.html\n科幻异能::/shuku/0/10/0/0/0/0/lastupdate/{{page}}.html\n恐怖灵异::/shuku/0/11/0/0/0/0/lastupdate/{{page}}.html\n惊悚推理::/shuku/0/12/0/0/0/0/lastupdate/{{page}}.html\n武侠仙侠::/shuku/0/13/0/0/0/0/lastupdate/{{page}}.html\n历史军事::/shuku/0/14/0/0/0/0/lastupdate/{{page}}.html\n穿越重生::/shuku/0/15/0/0/0/0/lastupdate/{{page}}.html\n综合其它::/shuku/0/16/0/0/0/0/lastupdate/{{page}}.html",
+  "header": "",
+  "lastUpdateTime": 1719532752688,
+  "loginUrl": "",
+  "respondTime": 5981,
+  "ruleBookInfo": {
+   "author": ".xq_bookne@div.-5@text",
+   "coverUrl": ".lazyload.img@src",
+   "init": "",
+   "intro": ".bookintro@text",
+   "kind": ".xq_bookne@div.-4@text##类别：",
+   "lastChapter": "",
+   "name": ".xq_bookne@class.one@em@text",
+   "tocUrl": ".btn_book@a.-1@href",
+   "wordCount": ".xq_bookne@div.-2@text##字数："
+  },
+  "ruleContent": {
+   "content": "id.YiJianZhan@html"
+  },
+  "ruleExplore": {
+   "author": "",
+   "bookList": "",
+   "bookUrl": "",
+   "intro": "",
+   "kind": "",
+   "lastChapter": "",
+   "name": ""
+  },
+  "ruleSearch": {
+   "author": "class.book_other@ownText",
+   "bookList": "id.sitebox@dl",
+   "bookUrl": "h3@tag.a.0@href",
+   "checkKeyWord": "",
+   "coverUrl": "tag.img@src",
+   "intro": "class.book_des@text",
+   "kind": "class.book_other@span@text",
+   "name": "dd@h3@a.0@text"
+  },
+  "ruleToc": {
+   "chapterList": "id.readerlist@ul@li@a",
+   "chapterName": "text",
+   "chapterUrl": "href",
+   "nextTocUrl": "text.下一页@href"
+  },
+  "searchUrl": "/modules/article/search.php,{\n\"charset\": \"utf-8\",\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}&searchtype=all\"\n}",
   "weight": 0,
   "adult": true
  },
